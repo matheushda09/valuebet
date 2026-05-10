@@ -1,0 +1,180 @@
+================================================================================
+ANALISE PROFUNDA - O QUE VOCE ESTA ERRANDO
+ROI Real PeixeEsperto: 7.43% | Casebre: agressivo/inconsistente
+================================================================================
+
+1. BENCHMARK CORRIGIDO (ROI REAL PEIXE = 7.43%)
+================================================================================
+
+--- PEIXEESPERTO ---
+Metrica         | Tipster Real    | Sua Copia       | Diferenca      
+-----------------------------------------------------------------
+ROI             |           7.43% |           7.48% |          +0.05%
+Taxa_Acerto     |          34.70% |          31.40% |          -3.30%
+Odd_Media       |           3.52  |           4.87  |          +1.35
+
+[OK] Voce esta REPLICANDO BEM o PeixeEsperto! ROI 7.48% vs real 7.43%
+
+2. PIORES ESPORTES (onde voce mais perde)
+================================================================================
+Esporte              | Ap |    Volume |     Lucro |   ROI | TxAc | Odd
+---------------------------------------------------------------------------
+Futebol              | 111 | R$ 4357.57 | R$ 1309.03 |  30.0% | 36.0% | 5.18
+Basquetebol          |  24 | R$  992.52 | R$ -427.14 | -43.0% | 16.7% | 4.08
+TÃ©nis               |   6 | R$  253.40 | R$  -63.90 | -25.2% | 33.3% | 3.48
+Beisebol             |   3 | R$  124.00 | R$  -16.00 | -12.9% | 33.3% | 4.70
+MMA                  |   3 | R$  182.00 | R$  -50.00 | -27.5% | 33.3% | 3.20
+HÃ³quei no gelo      |   2 | R$   59.24 | R$  -59.24 | -100.0% |  0.0% | 4.45
+
+--- RANKING DOS PIORES ESPORTES ---
+  Basquetebol: 24 apostas, ROI -43.0%, Lucro R$ -427.14
+  MMA: 3 apostas, ROI -27.5%, Lucro R$ -50.00
+  TÃ©nis: 6 apostas, ROI -25.2%, Lucro R$ -63.90
+  Beisebol: 3 apostas, ROI -12.9%, Lucro R$ -16.00
+  Futebol: 111 apostas, ROI 30.0%, Lucro R$ 1309.03
+
+3. PIORES CASAS DE APOSTAS
+================================================================================
+Casa                 | Ap |    Volume |     Lucro |   ROI | TxAc
+-----------------------------------------------------------------
+Esportiva            |  22 | R$  578.72 | R$  155.09 |  26.8% | 27.3%
+Betano               |  20 | R$ 1351.28 | R$  737.14 |  54.6% | 55.0%
+SportingBet          |  18 | R$  788.64 | R$  383.91 |  48.7% | 44.4%
+Betnacional          |  13 | R$  166.93 | R$  329.32 | 197.3% | 23.1%
+Novibet              |  12 | R$  365.00 | R$ -179.70 | -49.2% | 25.0%
+Esportes da Sorte    |   9 | R$  399.66 | R$ -100.91 | -25.2% | 22.2%
+BetMGM               |   8 | R$  422.00 | R$ -422.00 | -100.0% |  0.0%
+Superbet             |   8 | R$  535.00 | R$ -337.60 | -63.1% | 12.5%
+DonaldBet            |   8 | R$  138.90 | R$   91.75 |  66.1% | 62.5%
+Lottu                |   7 | R$  255.00 | R$   35.00 |  13.7% | 28.6%
+BetFair              |   7 | R$  331.60 | R$   25.56 |   7.7% | 28.6%
+Betsson              |   2 | R$   70.00 | R$   85.25 | 121.8% | 50.0%
+EstrelaBet           |   2 | R$   99.00 | R$  -99.00 | -100.0% |  0.0%
+Bet365               |   2 | R$  150.00 | R$    0.00 |   0.0% | 50.0%
+BetPix365            |   1 | R$   10.00 | R$  -10.00 | -100.0% |  0.0%
+4Win                 |   1 | R$   10.00 | R$   30.00 | 300.0% | 100.0%
+BetVIP               |   1 | R$    1.00 | R$   -1.00 | -100.0% |  0.0%
+KTO                  |   1 | R$   25.00 | R$  -25.00 | -100.0% |  0.0%
+GoldeBet             |   1 | R$   79.00 | R$  -79.00 | -100.0% |  0.0%
+Versus               |   1 | R$  100.00 | R$  137.50 | 137.5% | 100.0%
+Interbet             |   1 | R$    5.00 | R$   -5.00 | -100.0% |  0.0%
+Vupi                 |   1 | R$   50.00 | R$  -50.00 | -100.0% |  0.0%
+OleyBet              |   1 | R$   10.00 | R$  -10.00 | -100.0% |  0.0%
+
+--- RANKING DAS PIORES CASAS ---
+  BetMGM: 8 apostas, R$ 422.00 volume, ROI -100.0%, Lucro R$ -422.00
+  Superbet: 8 apostas, R$ 535.00 volume, ROI -63.1%, Lucro R$ -337.60
+  Novibet: 12 apostas, R$ 365.00 volume, ROI -49.2%, Lucro R$ -179.70
+  Esportes da Sorte: 9 apostas, R$ 399.66 volume, ROI -25.2%, Lucro R$ -100.91
+  BetFair: 7 apostas, R$ 331.60 volume, ROI 7.7%, Lucro R$ 25.56
+
+4. ANALISE CASEBRE - MULTIPLAS APOSTAS NO MESMO EVENTO
+================================================================================
+Total de eventos com multiplas apostas Casebre: 3
+Total de apostas Casebre em eventos multiplos: 22
+
+--- Eventos com multiplas apostas ---
+  2026-05-04 10:00:00: 10 apostas | Vol R$ 440.00 | Lucro R$ 12.50 | Odds: [4.35, 11.8, 10.0, 2.6, 4.0, 4.0, 4.0, 4.0, 3.75, 4.0]
+  2026-05-05 10:00:00: 9 apostas | Vol R$ 326.64 | Lucro R$ 95.61 | Odds: [3.75, 4.0, 3.6, 15.0, 2.71, 4.45, 10.2, 2.77, 4.0]
+  2026-05-04 08:00:00: 3 apostas | Vol R$ 166.66 | Lucro R$ 199.84 | Odds: [4.33, 4.0, 3.0]
+
+Resultado de apostas em eventos multiplos: R$ 307.95 (ROI 33.00%)
+
+5. ANALISE POR HORARIO DO DIA
+================================================================================
+Horario         | Ap |    Volume |     Lucro |   ROI | TxAc
+-----------------------------------------------------------------
+00:00h         |   2 | R$   40.00 | R$   66.25 | 165.6% | 50.0%
+01:00h         |   8 | R$  407.00 | R$ -230.56 | -56.6% | 25.0%
+02:00h         |   6 | R$  188.00 | R$ -159.56 | -84.9% | 16.7%
+08:00h         |   5 | R$  289.66 | R$  184.84 |  63.8% | 60.0%
+09:00h         |  14 | R$  586.28 | R$  -87.53 | -14.9% | 21.4%
+10:00h         |  14 | R$  538.00 | R$ -162.00 | -30.1% | 21.4%
+11:00h         |  12 | R$  534.40 | R$  659.25 | 123.4% | 50.0%
+12:00h         |  10 | R$  425.24 | R$ -228.84 | -53.8% | 20.0%
+13:00h         |   4 | R$  254.00 | R$  -56.60 | -22.3% | 25.0%
+14:00h         |   6 | R$  295.00 | R$  -91.48 | -31.0% | 16.7%
+15:00h         |   8 | R$  577.00 | R$  192.66 |  33.4% | 50.0%
+16:00h         |   2 | R$   35.00 | R$  -35.00 | -100.0% |  0.0%
+17:00h         |   6 | R$  207.00 | R$   57.25 |  27.7% | 66.7%
+18:00h         |  16 | R$  663.50 | R$ -249.00 | -37.5% | 18.8%
+19:00h         |   3 | R$  211.00 | R$  317.80 | 150.6% | 66.7%
+20:00h         |  21 | R$  328.65 | R$  -26.68 |  -8.1% | 33.3%
+21:00h         |   1 | R$   25.00 | R$  -25.00 | -100.0% |  0.0%
+22:00h         |   1 | R$   46.00 | R$   55.20 | 120.0% | 100.0%
+23:00h         |  10 | R$  318.00 | R$  511.75 | 160.9% | 40.0%
+
+--- Piores horarios ---
+  02:00h: 6 apostas, ROI -84.9%
+  01:00h: 8 apostas, ROI -56.6%
+  12:00h: 10 apostas, ROI -53.8%
+--- Melhores horarios ---
+  11:00h: 12 apostas, ROI 123.4%
+  19:00h: 3 apostas, ROI 150.6%
+  23:00h: 10 apostas, ROI 160.9%
+
+6. ANALISE POR FAIXA DE ODD
+================================================================================
+Faixa Odd    | Ap |    Volume |     Lucro |   ROI | TxAc
+-----------------------------------------------------------------
+<2           |   5 | R$  143.50 | R$   55.90 |  39.0% | 60.0%
+2-2.5        |  12 | R$  405.00 | R$  399.49 |  98.6% | 75.0%
+2.5-3        |  29 | R$ 1828.68 | R$  762.53 |  41.7% | 51.7%
+3-3.5        |  16 | R$  818.50 | R$ -351.23 | -42.9% | 18.8%
+3.5-4        |  21 | R$  885.66 | R$ -360.66 | -40.7% | 19.0%
+4-5          |  27 | R$  929.19 | R$  131.66 |  14.2% | 29.6%
+5-6          |  15 | R$  412.80 | R$   11.70 |   2.8% | 13.3%
+6-8          |   8 | R$  268.30 | R$ -244.54 | -91.1% | 12.5%
+8-10         |   4 | R$  115.00 | R$  110.00 |  95.7% | 25.0%
+10+          |  12 | R$  162.10 | R$  177.90 | 109.7% | 16.7%
+
+--- Piores faixas de odd ---
+  Odd 6-8: 8 apostas, ROI -91.1%
+  Odd 3-3.5: 16 apostas, ROI -42.9%
+  Odd 3.5-4: 21 apostas, ROI -40.7%
+
+7. PROJECAO FINANCEIRA - MES COM 1500 APOSTAS
+================================================================================
+Dados atuais de base:
+  Apostas na amostra: 149
+  Volume total: R$ 5,968.73
+  Stake media: R$ 40.06
+  Volume medio por aposta: R$ 40.06
+  ROI geral observado: 11.61%
+
+--- PROJECAO PARA 1500 APOSTAS/MES ---
+
+[CENARIO 1] Stake media atual (R$ 40.06):
+  Volume mensal: R$ 60,087.89
+  Lucro esperado (ROI 11.61%): R$ 6,973.99
+
+[CENARIO 2] Volume proporcional (R$ 40.06/aposta):
+  Volume mensal: R$ 60,087.89
+  Lucro esperado (ROI 11.61%): R$ 6,973.99
+
+[CENARIO 3] Se voce replicar o ROI real do Peixe (7.43%):
+  Volume mensal: R$ 60,087.89
+  Lucro esperado: R$ 4,464.53
+
+[CENARIO 4] Pessimista (metade do ROI, 5.80%):
+  Volume mensal: R$ 60,087.89
+  Lucro esperado: R$ 3,487.00
+
+--- BANCA RECOMENDADA ---
+  Para operar R$ 60,087.89/mes, recomenda-se banca de:
+  Conservadora (20%): R$ 12,017.58
+  Moderada (15%):     R$ 9,013.18
+  Agressiva (10%):    R$ 6,008.79
+
+8. RESUMO - O QUE VOCE ESTA ERRANDO
+================================================================================
+1. Esporte ruim: Basquetebol (24 apostas, ROI -43.0%)
+2. Casa problematica: BetMGM (8 apostas, ROI -100.0%)
+3. Odds muito altas: sua media 4.87 vs 3.52 do Peixe (apostando tarde?)
+
+--- RECOMENDACOES PRIORITARIAS ---
+1. PARE de apostar nos esportes com ROI negativo profundo
+2. Reduza ou elimine as casas com ROI < -50%
+3. Tente replicar odds mais proximas do Peixe (nao aposte se subiu muito)
+4. Cuidado com multiplas apostas Casebre no mesmo evento (ralo de variancia)
+5. Foque em Futebol e Basquete (se lucrativo), evite os outros

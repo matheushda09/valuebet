@@ -1,0 +1,70 @@
+======================================================================
+CORRECAO: Todas as apostas sem tipster sao do PeixeEsperto
+======================================================================
+
+PEIXEESPERTO (com nan corrigido):
+  Apostas:      121 (38G / 83R)
+  Volume:       R$ 4,738.43
+  Lucro:        R$ 354.30
+  ROI:          7.48%
+  Taxa acerto:  31.40%
+  Odd media:    4.87
+  Stake media:  R$ 39.16
+
+COMPARATIVO:
+  Antes (so tipster preenchido): 30 apostas, ROI -12.88%
+  Depois (com nan corrigido):    121 apostas, ROI 7.48%
+
+CASEBRE:
+  Apostas:      28 (10G / 18R)
+  Volume:       R$ 1,230.30
+  Lucro:        R$ 338.45
+  ROI:          27.51%
+  Taxa acerto:  35.71%
+
+GERAL (todos os tipsters):
+  Apostas:      149 (48G / 101R)
+  Volume:       R$ 5,968.73
+  Lucro:        R$ 692.75
+  ROI:          11.61%
+
+======================================================================
+RESUMO COMPARATIVO FINAL
+======================================================================
+Tipster         |  Apostas |       Volume |        Lucro |      ROI |   TxAc
+---------------------------------------------------------------------------
+PeixeEsperto    |      121 | R$  4738.43 | R$   354.30 |   7.48% |  31.4%
+Casebre         |       28 | R$  1230.30 | R$   338.45 |  27.51% |  35.7%
+TOTAL           |      149 | R$  5968.73 | R$   692.75 |  11.61% |  32.2%
+
+TOP 10 MAIORES LUCROS (com tipster corrigido):
+# 1 | 02/05/2026 19:04 | PeixeEsperto | Odd   2.8 | R$ 146.00 | Lucro R$  262.80
+# 2 | 04/05/2026 11:32 | PeixeEsperto | Odd   2.6 | R$ 150.00 | Lucro R$  247.50
+# 3 | 01/05/2026 23:23 | PeixeEsperto | Odd   5.3 | R$  50.00 | Lucro R$  215.00
+# 4 | 04/05/2026 18:19 | PeixeEsperto | Odd   9.0 | R$  25.00 | Lucro R$  200.00
+# 5 | 01/05/2026 23:22 | PeixeEsperto | Odd   5.0 | R$  50.00 | Lucro R$  200.00
+# 6 | 01/05/2026 15:34 | PeixeEsperto | Odd   4.3 | R$  52.00 | Lucro R$  173.16
+# 7 | 05/05/2026 10:01 | Casebre      | Odd   2.7 | R$ 100.00 | Lucro R$  171.00
+# 8 | 04/05/2026 08:59 | Casebre      | Odd   4.3 | R$  50.00 | Lucro R$  166.50
+# 9 | 03/05/2026 15:22 | PeixeEsperto | Odd  12.5 | R$  14.00 | Lucro R$  161.00
+#10 | 03/05/2026 11:07 | PeixeEsperto | Odd   2.5 | R$ 101.00 | Lucro R$  156.55
+
+TOP 10 MAIORES PREJUIZOS (com tipster corrigido):
+# 1 | 04/05/2026 15:38 | PeixeEsperto | Odd   3.0 | R$ 150.00 | Preju R$ -150.00
+# 2 | 03/05/2026 18:29 | PeixeEsperto | Odd   3.2 | R$ 121.00 | Preju R$ -121.00
+# 3 | 03/05/2026 14:14 | PeixeEsperto | Odd   3.5 | R$ 103.00 | Preju R$ -103.00
+# 4 | 04/05/2026 12:25 | PeixeEsperto | Odd   3.6 | R$ 102.00 | Preju R$ -102.00
+# 5 | 04/05/2026 20:54 | PeixeEsperto | Odd   4.1 | R$ 100.00 | Preju R$ -100.00
+# 6 | 04/05/2026 08:50 | PeixeEsperto | Odd   2.9 | R$  99.00 | Preju R$  -99.00
+# 7 | 01/05/2026 15:35 | PeixeEsperto | Odd   3.1 | R$  92.00 | Preju R$  -92.00
+# 8 | 01/05/2026 01:05 | PeixeEsperto | Odd   2.9 | R$  85.00 | Preju R$  -85.00
+# 9 | 04/05/2026 17:26 | Casebre      | Odd   7.0 | R$  82.00 | Preju R$  -82.00
+#10 | 04/05/2026 18:21 | PeixeEsperto | Odd   4.3 | R$  79.00 | Preju R$  -79.00
+
+BENCHMARK: SEU PEIXEESPERTO vs PEIXEESPERTO REAL
+======================================================================
+Metrica         | Tipster Real    | Sua Copia       | Diferenca      
+-----------------------------------------------------------------
+ROI             |          13.04% |           7.48% |          -5.56%
+Taxa_Acerto     |          34.70% |          31.40% |          -3.30%
+Odd_Media       |           3.52% |           4.87% |          +1.35%

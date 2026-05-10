@@ -1,0 +1,13 @@
+ANALISE DE APOSTAS PENDENTES POR MES
+====================================================================================================
+
+Meses disponiveis:
+AnoMes
+2026-02    1199
+Freq: M, Name: count, dtype: int64
+
+MES 2026-02:
+  Total: 1199 | Ganha: 386 | Perdida: 796 | Pendente: 1 | Anulada: 16
+  --- LISTA DE PENDENTES ---
+    24/02/2026 15:19 | Sportingbet  | Futebol    | Internazionale x Bodo/Glimt         | Inter de MilÆo classifica no tempo  | Odd 3     | R$ 50
+

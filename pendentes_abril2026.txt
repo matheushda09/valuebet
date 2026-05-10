@@ -1,0 +1,229 @@
+========================================================================================================================
+APOSTAS PENDENTES - ABRIL/2026 (176 apostas)
+========================================================================================================================
+
+#  1 | 07/04/2026 08:06 | BetMGM          | Futebol      | FC Barcelona x Atltico Madrid / Paris S | Sim Ambos os Times Marcam / Sim Ambos os | Odd 2.53  | R$   97.00
+#  2 | 07/04/2026 08:07 | BetMGM          | Futebol      | Montevideo City Torque x Gremio          | Empate ou Gremio / Menos 2.5 / Chance Du | Odd 2.63  | R$  100.00
+#  3 | 09/04/2026 08:54 | Sportingbet     | Futebol      | Rosario Central x Club Libertad          | Rosario Central e Club Libertad vencem / | Odd 4.75  | R$   86.00
+#  4 | 11/04/2026 06:30 | BetMGM          | Futebol      | Athletico Paranaense x Chapecoense       | Athletico Paranaense vencer sem sofrer g | Odd 2.75  | R$   61.00
+#  5 | 11/04/2026 06:32 | BetMGM          | Futebol      | Athletico Paranaense x Chapecoense / Bot | Athletico, Botafogo e Cruzeiro ML        | Odd 6.06  | R$   38.00
+#  6 | 11/04/2026 06:34 | BetMGM          | Futebol      | Benfica Lisboa x Nacional da Madeira / G | Mais 2.5 Total de Gols                   | Odd 2.6   | R$  100.00
+#  7 | 11/04/2026 11:16 | bet365          | Futebol      | Remo x Vasco da Gama                     | Mais de 0.5 / Jogador - Chutes ao Gol    | Odd 2.0   | R$   50.00
+#  8 | 12/04/2026 06:33 | BetMGM          | Futebol      | Levante UD x Getafe CF                   | Sim Ambos os Times Marcam / Ambos Marcam | Odd 2.45  | R$   95.00
+#  9 | 12/04/2026 08:09 | Sportingbet     | Futebol      | Lan£s x Vlez Sarsfield                  | Lan£s e Vlez Sarsfield vencem / Resulta | Odd 3.0   | R$   47.00
+# 10 | 13/04/2026 08:46 | Sportingbet     | Futebol      | Bayern de Munique x Arsenal              | Bayern de Munique e Arsenal vencem / Res | Odd 2.6   | R$   16.00
+# 11 | 14/04/2026 04:03 | Novibet         | Futebol      | Vasco da Gama RJ x Audax Italiano        | Intervalo/Final Vasco da Gama RJ/Vasco d | Odd 3.1   | R$   47.00
+# 12 | 14/04/2026 08:12 | Novibet         | H¢quei no Gelo | BOS Bruins x NY Islanders & MON Canadien | Todos para Ganhar / Resultado Final      | Odd 6.0   | R$   50.00
+# 13 | 14/04/2026 08:20 | BetMGM          | Futebol      | Corinthians x Independiente Santa Fe / C | Cruzeiro, Fluminense e Corinthians ML    | Odd 3.76  | R$   76.00
+# 14 | 15/04/2026 20:58 | Superbet        | Futebol      | Corinthians x Independiente Santa Fe     | Corinthians ML e ter mais chute a gol e  | Odd 3.25  | R$  230.00
+# 15 | 16/04/2026 04:33 | Novibet         | Futebol      | Nottingham Forest x FC Porto             | FC Porto Para Qualificar-se / Qualifica | Odd 2.4   | R$  106.00
+# 16 | 16/04/2026 04:56 | Novibet         | Futebol      | Flamengo RJ x Independiente Medellin     | Intervalo/Final Flamengo RJ e Mais de 2. | Odd 3.0   | R$   84.00
+# 17 | 16/04/2026 07:42 | Sportingbet     | Futebol      | Palmeiras x Flamengo x Penarol           | Palmeiras vencem / Flamengo vencem / Pen | Odd 3.25  | R$   68.00
+# 18 | 18/04/2026 07:42 | Sportingbet     | Basquete     | Trento x Treviso                         | Trento e Treviso vencem (incl. prorroga | Odd 2.8   | R$   95.00
+# 19 | 19/04/2026 06:57 | Novibet         | Futebol      | AC Milan x Nottingham Forest x AS Monaco | Todos para Ganhar / Resultado Final      | Odd 4.25  | R$   82.00
+# 20 | 19/04/2026 09:22 | McGames         | Futebol      | Santos x Fluminense                      | Neymar marcar ou dar assistncia / Jogad | Odd 2.4   | R$   20.00
+# 21 | 19/04/2026 09:31 | McGames         | Futebol      | Manchester City FC x Arsenal FC          | Haaland ou Gyokeres marcar / Jogador par | Odd 2.0   | R$   20.00
+# 22 | 19/04/2026 12:59 | Esportiva       | Futebol      | Flamengo x Bahia                         | Flamengo / 1§ tempo - primeiro gol       | Odd 2.0   | R$  100.00
+# 23 | 19/04/2026 13:20 | Sportingbet     | Basquete     | Detroit Pistons x Portland Trail Blazers | Detroit Pistons e Portland Trail Blazers | Odd 8.3   | R$   19.00
+# 24 | 19/04/2026 13:23 | Sportingbet     | Beisebol     | New York Yankees x Philadelphia Phillies | New York Yankees, Philadelphia Phillies  | Odd 6.5   | R$   36.00
+# 25 | 19/04/2026 13:27 | Sportingbet     | Beisebol     | Los Angeles Dodgers x Athletics x San Di | Los Angeles Dodgers, Athletics e San Die | Odd 5.0   | R$   29.00
+# 26 | 19/04/2026 13:33 | Sportingbet     | H¢quei no Gelo | Colorado Avalanche x Montreal Canadiens  | Colorado Avalanche e Montreal Canadiens  | Odd 4.15  | R$   64.00
+# 27 | 19/04/2026 13:41 | Betano          | Futebol      | Flamengo x Bahia                         | Flamengo vence o 1§T de 0                | Odd 2.59  | R$  114.00
+# 28 | 19/04/2026 14:59 | Novibet         | Beisebol     | SEA Mariners x BOS Red Sox & SD Padres   | Mariners, Red Sox e Padres vencem        | Odd 6.0   | R$   17.00
+# 29 | 19/04/2026 15:13 | Sportingbet     | H¢quei no Gelo | Dupla                                    | Buffalo Sabres e Vegas Golden Knights ve | Odd 3.1   | R$   98.10
+# 30 | 19/04/2026 15:23 | Sportingbet     | Beisebol     | Tripla                                   | Los Angeles Dodgers, Athletics e San Die | Odd 5.0   | R$   22.46
+# 31 | 19/04/2026 16:19 | Jogo de Ouro    | Futebol      | Palmeiras x Athletico x PR               | Palmeiras ML HT e Athletico 3+ cantos    | Odd 3.2   | R$   30.00
+# 32 | 19/04/2026 16:27 | Jogo de Ouro    | Futebol      | Fortaleza x Crici£ma                     | BTTS e 4+ cantos HT                      | Odd 3.15  | R$   30.00
+# 33 | 19/04/2026 17:15 | betpontobet     | Futebol      | Crystal Palace x West Ham                | Crystal Palace ML                        | Odd 2.61  | R$   42.00
+# 34 | 19/04/2026 17:18 | betpontobet     | Futebol      | Tigre x Hurac n                          | Tigre ML                                 | Odd 2.36  | R$   42.00
+# 35 | 19/04/2026 17:20 | betpontobet     | Futebol      | Gimnasia Mendoza x Lan£s                 | BTTS                                     | Odd 2.56  | R$   41.00
+# 36 | 19/04/2026 21:09 | 7K              | eSports      | Bilibili Gaming x Invictus Gaming        | Invictus Gaming +10.5 / Mapa 1 - Mortes  | Odd 1.75  | R$  179.00
+# 37 | 19/04/2026 21:09 | 7K              | eSports      | Bilibili Gaming x Invictus Gaming        | Invictus Gaming +10.5 / Mapa 2 - Mortes  | Odd 1.75  | R$  179.00
+# 38 | 19/04/2026 23:41 | Superbet        | Tnis        | Polina Kudermetova x Lea Boskovic        | Menos de 18.5 / Total de Games           | Odd 2.2   | R$  114.00
+# 39 | 20/04/2026 00:02 | Betfair         | Futebol      | Crystal Palace x West Ham                | Mais de 5.5 Escanteios do Crystal Palace | Odd 1.95  | R$   68.00
+# 40 | 20/04/2026 08:45 | Betano          | Futebol      | Flamengo (F) x Bahia (F)                 | Flamengo (F) & Mais de 2.5 / Resultado F | Odd 2.85  | R$   59.24
+# 41 | 20/04/2026 09:20 | Esportiva       | Futebol      | San Lorenzo x Vlez Sarsfield            | O1.5 gols, o0.5 gols para San lorenzo e  | Odd 4.2   | R$   50.00
+# 42 | 20/04/2026 09:28 | Esportiva       | Futebol      | Gimnasia y Esgrima Mendoza x Atltico La | O1.5 gols, o0.5 gols para Gimnasia y Esg | Odd 4.4   | R$   50.00
+# 43 | 20/04/2026 09:29 | Esportiva       | Futebol      | Crystal Palace x WestHam                 | DC West Ham, o2.5 gols e BTTS            | Odd 4.5   | R$   41.00
+# 44 | 20/04/2026 09:46 | Esportiva       | Basquete     | Denver Nuggets x Minnesota Timberwolves  | Jokic 29+pt, Edwards 5+ assist e o228.5  | Odd 5.5   | R$   32.00
+# 45 | 20/04/2026 09:52 | MultiBet        | Futebol      | Lecce x Fiorentina                       | Lecce ou Fiorentina, ambas marcam e o7.5 | Odd 5.0   | R$   24.00
+# 46 | 20/04/2026 10:05 | Novibet         | Futebol      | Crystal Palace x West Ham                | Valentin Castellanos Gol ou Assistncia  | Odd 3.0   | R$   50.00
+# 47 | 20/04/2026 10:31 | Sportingbet     | H¢quei no Gelo | Dupla                                    | Pittsburgh Penguins e Carolina Hurricane | Odd 3.0   | R$   28.00
+# 48 | 20/04/2026 10:50 | Jogo de Ouro    | Futebol      | Moreirense x Estoril Praia               | Estoril Praia / Primeiro gol             | Odd 2.0   | R$   30.00
+# 49 | 20/04/2026 10:56 | Jogo de Ouro    | Futebol      | Lecce x Fiorentina                       | DC Fiorentina e BTTS NÇO                 | Odd 3.0   | R$   30.00
+# 50 | 20/04/2026 11:01 | Jogo de Ouro    | Futebol      | San Lorenzo x Vlez Sarsfield            | O1.5 gols, gol HT e 2.5 cantos HT        | Odd 3.1   | R$   30.00
+# 51 | 20/04/2026 11:57 | Sportingbet     | Basquete     | Tripla                                   | Cavaliers, Knicks e Nuggets vencem       | Odd 2.65  | R$  100.00
+# 52 | 20/04/2026 14:08 | Betano          | Basquete     | Cleveland Cavaliers x Toronto Raptors    | Immanuel Quickley 21+ PRA                | Odd 2.22  | R$   30.00
+# 53 | 20/04/2026 14:40 | Betano          | Futebol      | Central Cordoba x CA Platense            | 0-0 HT                                   | Odd 2.38  | R$  105.00
+# 54 | 20/04/2026 16:28 | Superbet        | Futebol      | SÆo Paulo (Feminino) x Santos (Feminino) | Vencer a partida (20/04) / Vencer a part | Odd 4.5   | R$   37.00
+# 55 | 20/04/2026 16:56 | Jogo de Ouro    | Basquete     | Denver Nuggets x Minnesota Timberwolves  | Denver Nuggets (-4.5) / Nikola Jokic (DE | Odd 3.0   | R$   40.00
+# 56 | 20/04/2026 17:29 | betpontobet     | Futebol      | Brighton x Chelsea                       | Brighton / Resultado Final 1X2           | Odd 2.56  | R$   33.00
+# 57 | 20/04/2026 17:34 | betpontobet     | Futebol      | Coventry x Portsmouth                    | Coventry / 1§ Tempo 1X2                  | Odd 2.35  | R$   25.00
+# 58 | 20/04/2026 17:37 | betpontobet     | Futebol      | Leicester x Hull City                    | Leicester / 1§ Tempo 1X2                 | Odd 2.85  | R$   40.00
+# 59 | 20/04/2026 17:38 | betpontobet     | Futebol      | Girona x Real Betis                      | Girona / Resultado Final 1x2             | Odd 2.7   | R$   48.00
+# 60 | 20/04/2026 17:47 | Jogo de Ouro    | Basquete     | Denver Nuggets x Minnesota Timberwolves  | Nikola Jokic (DEN) sim / Para anotar um  | Odd 2.0   | R$   40.00
+# 61 | 20/04/2026 17:53 | Jogo de Ouro    | Basquete     | Cleveland Cavaliers x Toronto Raptors    | Donovan Mitchell (CLE) mais 2.5 / Immanu | Odd 3.15  | R$   40.00
+# 62 | 20/04/2026 18:24 | McGames         | Futebol      | CampeÆo da Premier League                | MANCHESTER CITY / Quem ser  o campeÆo?   | Odd 1.85  | R$   40.00
+# 63 | 20/04/2026 18:30 | Betano          | Basquete     | Cleveland Cavaliers x Toronto Raptors    | 33+ / Total de Pontos, Rebotes e Assist | Odd 2.7   | R$   55.00
+# 64 | 20/04/2026 18:37 | Betano          | Basquete     | Denver Nuggets x Minnesota Timberwolves  | Jokic 30+ pts, Edwards 28+ pts           | Odd 5.3   | R$   17.00
+# 65 | 20/04/2026 18:40 | McGames         | Futebol      | Athletic Bilbao x CA Osasuna / RCD Mallo | Athletic Bilbao e Mallorca vencerem / Re | Odd 5.25  | R$   16.00
+# 66 | 20/04/2026 18:41 | McGames         | Futebol      | Inter de MilÆo x Como 1907               | Nico Paz ou Thuram marcar / Jogador para | Odd 2.5   | R$   20.00
+# 67 | 20/04/2026 18:44 | McGames         | Futebol      | Girona FC x Real Btis; Real Madrid x De | Girona e Real Madrid vencerem / Resultad | Odd 3.8   | R$   20.00
+# 68 | 20/04/2026 18:47 | McGames         | Futebol      | Botafogo x Chapecoense                   | Botafogo vencer o primeiro tempo e parti | Odd 3.5   | R$   30.00
+# 69 | 20/04/2026 19:14 | Superbet        | Basquete     | Cleveland Cavaliers x Toronto Raptors    | James Harden 8+ assist                   | Odd 2.25  | R$   91.00
+# 70 | 20/04/2026 19:16 | Superbet        | Basquete     | Denver Nuggets x Minnesota Timberwolves  | Jokic 30+ pts                            | Odd 2.5   | R$   53.00
+# 71 | 20/04/2026 19:50 | Sportingbet     | H¢quei no Gelo | Dallas Stars x Edmonton Oilers           | Dallas Stars e Edmonton Oilers vencem /  | Odd 3.0   | R$  102.38
+# 72 | 20/04/2026 20:56 | Esportiva       | Basquete     | Denver Nuggets x Minnesota Timberwolves  | Anthony Edwards (MIN) mais 25.5 / Pontos | Odd 2.0   | R$  150.00
+# 73 | 20/04/2026 21:49 | KTO             | Futebol      | Bragantino x Mirassol                    | Empate / Resultado Final                 | Odd 3.2   | R$   69.00
+# 74 | 20/04/2026 21:51 | KTO             | Futebol      | Fortaleza x CRB                          | Empate / Resultado Final                 | Odd 3.15  | R$   50.00
+# 75 | 24/04/2026 05:58 | Sportingbet     | Futebol      | Brest x Lens                             | Lens vence / +2.5 gols / +9.5 escanteios | Odd 6.0   | R$   25.00
+# 76 | 26/04/2026 00:14 | Betnacional     | Futebol      | Oper rio PR x Fortaleza                  | Menos de 5.5 / CartÆo - Total de Cartäes | Odd 2.41  | R$  130.00
+# 77 | 26/04/2026 12:58 | Esportiva       | Tnis        | Joao Fonseca x Rafael Jodar              | Joao Fonseca (-1.5) / Handicap de jogos  | Odd 2.7   | R$   50.00
+# 78 | 26/04/2026 13:37 | Superbet        | Basquete     | Philadelphia 76ers x Boston Celtics      | Jayson Tatum - Marcar Duplo-Duplo (Inc.  | Odd 2.4   | R$  140.00
+# 79 | 26/04/2026 13:53 | Betano          | Futebol      | Athletico x PR x Vit¢ria                 | Athetico vence de 0 o HT                 | Odd 2.71  | R$   89.00
+# 80 | 26/04/2026 14:30 | Sportingbet     | Basquete     | Boston Celtics x Philadelphia 76ers      | Celtics ML e Jaylen Brown 30+ pts        | Odd 3.75  | R$   74.10
+# 81 | 26/04/2026 14:32 | Sportingbet     | H¢quei no Gelo | Dupla                                    | Boston Bruins e Colorado Avalanche vence | Odd 3.3   | R$   77.00
+# 82 | 26/04/2026 14:37 | Sportingbet     | H¢quei no Gelo | Edmonton Oilers x Anaheim Ducks          | Edmonton Oilers vence e Connor McDavid m | Odd 4.0   | R$   67.92
+# 83 | 26/04/2026 16:07 | Esportiva       | Basquete     | Houston Rockets x LA Lakers              | Houston Rockets e mais de 53.5 / 1§ quar | Odd 3.7   | R$   66.66
+# 84 | 26/04/2026 17:14 | betpontobet     | Futebol      | Lazio x Udinese                          | BTTS                                     | Odd 2.16  | R$   50.00
+# 85 | 26/04/2026 17:15 | betpontobet     | Futebol      | Manchester United x Brentford            | Manchester United ML HT                  | Odd 2.54  | R$   34.00
+# 86 | 26/04/2026 17:17 | betpontobet     | Futebol      | Athletic Club MG x N utico Capibaribe    | Athletic Club ML                         | Odd 2.77  | R$   32.00
+# 87 | 26/04/2026 17:26 | Superbet        | Basquete     | Philadelphia 76ers x Boston Celtics      | Celtics ML e Jayson Tatum DD             | Odd 2.4   | R$  229.00
+# 88 | 26/04/2026 17:33 | Jogo de Ouro    | Futebol      | Man United x Brentford                   | Mais de 6.5 / Man United total de escant | Odd 2.5   | R$   40.00
+# 89 | 26/04/2026 18:42 | Superbet        | Tnis        | Adolfo Daniel Vallejo x Flavio Cobolli   | Mais de 2.5 sets / Total de Sets         | Odd 2.55  | R$   32.00
+# 90 | 26/04/2026 19:07 | Esportiva       | Basquete     | Philadelphia 76ers x Boston Celtics      | Paul George (PHI) mais 19.5 / Pontos (in | Odd 2.92  | R$   93.75
+# 91 | 26/04/2026 19:12 | GoldeBet        | Basquete     | Houston Rockets x LA Lakers              | Amen Thompson (HOU) sim / Duplo Duplo (i | Odd 3.8   | R$   95.00
+# 92 | 26/04/2026 20:19 | Novibet         | Futebol      | Atltico MG x Flamengo RJ                | Flamengo RJ para ganhar ? Mais de 2.5 Go | Odd 3.6   | R$   44.00
+# 93 | 26/04/2026 21:48 | Betfair         | Futebol      | Man Utd x Brentford                      | O1.5 gols e 3.5 cards                    | Odd 2.3   | R$   42.00
+# 94 | 26/04/2026 22:16 | Novibet         | Basquete     | HOU Rockets x LA Lakers                  | Lebron 31+ pts                           | Odd 4.5   | R$   96.00
+# 95 | 27/04/2026 09:56 | Esportiva       | Basquete     | Phoenix Suns x Oklahoma City Thunder     | OKC ML, Shai 31.5pt e 6.5 assist         | Odd 4.6   | R$   50.00
+# 96 | 27/04/2026 09:58 | Esportiva       | Futebol      | Vlez Sarsfield x Union de Santa Fe      | Vlez Sarsfield ou Union de Santa Fe no  | Odd 5.0   | R$   49.00
+# 97 | 27/04/2026 10:30 | Sportingbet     | Futebol      | Besiktas x Fatih Karagumruk              | Besiktas HT/FT                           | Odd 2.1   | R$   58.00
+# 98 | 27/04/2026 12:39 | Sportingbet     | H¢quei no Gelo | Philadelphia Flyers x Pittsburgh Penguin | Pittsburgh Penguins ML e Sidney Crosby a | Odd 5.3   | R$   47.50
+# 99 | 27/04/2026 12:45 | Sportingbet     | H¢quei no Gelo | Vegas Golden Knights x Utah Mammoth      | Vegas Golden Knights vence e Jack Eichel | Odd 5.85  | R$   42.12
+#100 | 27/04/2026 12:52 | Betnacional     | Futebol      | PSG x Bayern                             | PSG ML, Dembele e Kane anytime           | Odd 20.0  | R$   10.00
+#101 | 27/04/2026 12:56 | Superbet        | Basquete     | Phoenix Suns x Oklahoma City Thunder     | Devin Booker e Shai marcam 25+ pts cada  | Odd 3.35  | R$  107.00
+#102 | 27/04/2026 13:00 | Betfair         | Futebol      | PSG x Bayern Munich                      | O. Dembele e H. Kane dÆo 2+ chutes a gol | Odd 7.0   | R$   27.00
+#103 | 27/04/2026 13:06 | Superbet        | Basquete     | Phoenix Suns x Oklahoma City Thunder     | Dillon Brooks 19+ pts                    | Odd 2.07  | R$    5.00
+#104 | 27/04/2026 13:09 | Jogo de Ouro    | Futebol      | Lazio x Udinese                          | Udinese DC e 4+ escanteios HT            | Odd 3.0   | R$   40.00
+#105 | 27/04/2026 13:18 | Sportingbet     | Futebol      | Tripla                                   | Neom, Al Hilal e Al-Khaleej vencem       | Odd 3.0   | R$   40.00
+#106 | 27/04/2026 13:20 | Sportingbet     | Futebol      | Tripla                                   | San Lorenzo de Almagro, Botafogo e Barra | Odd 5.5   | R$   17.00
+#107 | 27/04/2026 14:09 | bet365          | Futebol      | Man Utd x Brentford                      | BTTS e 9+ escanteios                     | Odd 3.0   | R$   50.00
+#108 | 27/04/2026 17:46 | Donald Bet      | Futebol      | Paris St x Germain x Bayern de Munique   | Paris St-Germain / Resultado Final 1x2   | Odd 2.5   | R$   50.00
+#109 | 27/04/2026 17:49 | Donald Bet      | Futebol      | Southampton x Ipswich                    | Southampton / Resultado Final 1x2        | Odd 2.36  | R$   50.00
+#110 | 27/04/2026 18:28 | McGames         | Futebol      | Atltico Lanus x LDU Quito / Clube Liber | Lanus e Libertad vencerem / Resultado Fi | Odd 5.2   | R$   15.00
+#111 | 27/04/2026 18:34 | Betano          | Basquete     | Orlando Magic x Detroit Pistons          | 40+ / Total de Pontos, Rebotes e Assist | Odd 3.5   | R$   25.00
+#112 | 27/04/2026 18:46 | Superbet        | Vlei        | Minas TC x Sada Cruzeiro                 | Sada Cruzeiro - Vencer a partida / Mais  | Odd 2.6   | R$   28.00
+#113 | 27/04/2026 18:50 | Betfair         | Futebol      | PSG x Bayern de Munique                  | M. Olise d  1+ chutes no gol / D. Doue s | Odd 2.05  | R$   25.00
+#114 | 27/04/2026 19:17 | Jogo de Ouro    | Basquete     | Phoenix Suns x Oklahoma City Thunder     | Oklahoma City Thunder (-13.5) / Shai Gil | Odd 4.5   | R$   15.00
+#115 | 27/04/2026 19:29 | Betano          | Basquete     | Orlando Magic x Detroit Pistons          | Franz Wagner 19+ pts                     | Odd 2.18  | R$  135.00
+#116 | 27/04/2026 21:29 | Betano          | Basquete     | Phoenix Suns x Oklahoma City Thunder     | Alex Caruso 6+ pts, Jalen Green 3+ ast e | Odd 3.5   | R$  136.00
+#117 | 28/04/2026 07:23 | Novibet         | Tnis        | Aryna Sabalenka x Hailey Baptiste        | Aryna Sabalenka Ganha & Mais de 19.5 Gam | Odd 2.8   | R$  146.00
+#118 | 28/04/2026 07:30 | Sportingbet     | Futebol      | Neom x Al Hilal e Al x Khaleej Saihat    | Neom, Al Hilal e Al-Khaleej Saihat vence | Odd 2.87  | R$   67.00
+#119 | 28/04/2026 07:36 | Sportingbet     | Futebol      | Juventud de Las Piedras x Racing Club Av | Juventud, Racing e Riestra ML            | Odd 9.5   | R$   30.00
+#120 | 29/04/2026 05:55 | Sportingbet     | Futebol      | Corinthians x Independiente Medellin     | Corinthians e Independiente Medellin ven | Odd 2.3   | R$   38.00
+#121 | 29/04/2026 06:02 | bet365          | Futebol      | Mirassol x Always Ready                  | Mirassol Marcar em Ambos os Tempos / Alw | Odd 3.5   | R$   50.00
+#122 | 29/04/2026 07:02 | Sportingbet     | Futebol      | Arsenal x Sporting                       | Ambos vencem / Resultado Final           | Odd 3.0   | R$   19.00
+#123 | 29/04/2026 09:16 | Esportiva       | Futebol      | Caracas x Racing Club                    | Racing ML, over 2.5 gols e 5.5 cards     | Odd 5.5   | R$   22.00
+#124 | 29/04/2026 09:22 | Esportiva       | Futebol      | Deportivo Riestra x Torque               | Deportivo Riestra ou Torque vence HT, ov | Odd 6.0   | R$   50.00
+#125 | 29/04/2026 09:27 | Esportiva       | Futebol      | ABC FC RN x Ferrovi rio                  | ABC FC RN ou Ferrovi rio vence HT, BTTS  | Odd 5.2   | R$   50.00
+#126 | 29/04/2026 09:32 | Esportiva       | Futebol      | Botafogo PB x Fluminense EC PI           | Botafogo ML e BTTS                       | Odd 5.0   | R$   36.00
+#127 | 29/04/2026 09:36 | Esportiva       | Futebol      | CS Cienciano x Atltico x MG             | Cienciano ou Atltico-MG vence HT, BTTS  | Odd 5.3   | R$   35.00
+#128 | 29/04/2026 12:23 | Esportiva       | Futebol      | Al Riyadh x Al Qadisiya / Al Taawon x Al | 3+ gols nos 3 jogos                      | Odd 4.7   | R$   42.00
+#129 | 29/04/2026 12:25 | Esportiva       | Futebol      | Al Riyadh x Al Qadisiya / Al Taawon x Al | BTTS nos 3 jogos                         | Odd 5.0   | R$   37.00
+#130 | 29/04/2026 12:38 | Esportiva       | Basquete     | Detroit Pistons x Orlando Magic          | Pistons 106+ pts                         | Odd 1.55  | R$  150.00
+#131 | 29/04/2026 13:13 | Sportingbet     | Basquete     | Orlando Magic x Detroit Pistons          | Pistons ML e Cade Cunningham 30+ pts     | Odd 2.85  | R$   30.00
+#132 | 29/04/2026 13:20 | KTO             | Futebol      | Atltico Madrid x Arsenal                | Julian Alvarez G/A                       | Odd 3.0   | R$   25.00
+#133 | 29/04/2026 13:59 | Sportingbet     | Futebol      | Dupla                                    | Arsenal e Sporting vencem                | Odd 3.0   | R$   54.00
+#134 | 29/04/2026 14:07 | Sportingbet     | Futebol      | Dupla                                    | Corinthians e Independiente Medellin ven | Odd 2.3   | R$   24.00
+#135 | 29/04/2026 14:18 | Jogo de Ouro    | Futebol      | Atletico Madrid x Arsenal FC             | Empate ou Arsenal FC / Mais de 0.5 / Cha | Odd 2.4   | R$   30.00
+#136 | 29/04/2026 15:01 | Betano          | Futebol      | Atltico de Madrid x Arsenal             | Atltico de Madrid DC HT/FT e Under 1.5  | Odd 3.18  | R$  288.00
+#137 | 29/04/2026 15:15 | Superbet        | Basquete     | Los Angeles Lakers x Houston Rockets     | LeBron James - Marcar Duplo-Duplo (incl. | Odd 2.7   | R$   70.00
+#138 | 29/04/2026 15:23 | EstrelaBet      | Futebol      | Atltico Madrid x Arsenal                | Marcar gol ou dar assistncia Antoine Gr | Odd 3.5   | R$   20.00
+#139 | 29/04/2026 15:53 | Novibet         | Futebol      | Atltico Madrid x Arsenal                | Viktor Gyokeres ou Julian Alvarez para M | Odd 2.5   | R$   50.00
+#140 | 29/04/2026 16:24 | Donald Bet      | Futebol      | Bragantino x River Plate                 | Sim / Ambos os Times Marcam              | Odd 2.12  | R$   23.00
+#141 | 29/04/2026 18:23 | Stake           | Futebol      | Arsenal x Fulham                         | Arsenal vence sem sofrer gols            | Odd 2.75  | R$   53.00
+#142 | 29/04/2026 18:32 | Stake           | Futebol      | M£ltipla                                 | Arsenal, Barcelona, PSG e Bayern vencem  | Odd 4.6   | R$   25.93
+#143 | 29/04/2026 18:33 | Superbet        | Basquete     | Detroit Pistons x Orlando Magic          | Desmond Bane 3+ cestas de 3              | Odd 2.47  | R$   44.00
+#144 | 29/04/2026 18:36 | Betano          | Basquete     | Cleveland Cavaliers x Toronto Raptors    | Scottie Barnes 38+ PRA                   | Odd 3.35  | R$  149.00
+#145 | 29/04/2026 18:39 | Stake           | Futebol      | Tripla                                   | Real Madrid, Flamengo e Inter de MilÆo v | Odd 3.75  | R$   33.95
+#146 | 29/04/2026 18:55 | Betfair         | Basquete     | Tripla                                   | LeBron James, James Harden e Paolo Banch | Odd 4.5   | R$   39.95
+#147 | 29/04/2026 19:10 | Betano          | Futebol      | Estudiantes de La Plata x Flamengo       | Flamengo 1+ gols e Flamengo 13+ chutes   | Odd 3.05  | R$   35.00
+#148 | 29/04/2026 19:46 | Esportiva       | Basquete     | Cleveland Cavaliers x Toronto Raptors    | Cavaliers ML 1q e 54+ pts no 1q          | Odd 3.1   | R$   85.71
+#149 | 29/04/2026 19:48 | Esportiva       | Basquete     | LA Lakers x Houston Rockets              | Lakers ML HT e 101+ pts HT               | Odd 3.6   | R$   69.23
+#150 | 30/04/2026 00:35 | Sportingbet     | Futebol      | Club Bolivar x Independiente Rivadavia   | Club Bolivar e Independiente Rivadavia v | Odd 3.0   | R$   26.00
+#151 | 30/04/2026 01:55 | Novibet         | Basquete     | Jalen Brunson / Nikola Jokic             | Jalen Brunson o26.5 pontos e Jokic o28.5 | Odd 3.8   | R$   50.00
+#152 | 30/04/2026 03:13 | McGames         | Futebol      | Rayo Vallecano x Strasbourg              | Ambas as equipas marcarem / Mais de 9.5  | Odd 4.0   | R$   30.00
+#153 | 30/04/2026 03:48 | Novibet         | Futebol      | CS Independiente Rivadavia x Independien | Todos para Ganhar / Resultado Final      | Odd 4.0   | R$    8.00
+#154 | 30/04/2026 06:30 | Novibet         | Tnis        | Flavio Cobolli x Alexander Zverev        | Resultado Correto 1-2                    | Odd 3.8   | R$   34.00
+#155 | 30/04/2026 10:02 | Esportiva       | Futebol      | Vasco da Gama x Olimpia                  | Vasco da Gama, o2.5 gols e o0.5 gols no  | Odd 4.3   | R$   50.00
+#156 | 30/04/2026 10:13 | Esportiva       | Futebol      | Bol¡var x Fluminense                     | Menos de 11.5 chutes a gol               | Odd 1.6   | R$   26.00
+#157 | 30/04/2026 10:33 | Jogo de Ouro    | Futebol      | Independiente Rivadavia x Deportivo La G | O2.5 gols e chance dupla                 | Odd 2.35  | R$   30.00
+#158 | 30/04/2026 10:39 | Jogo de Ouro    | Futebol      | CA Tigre x Amrica de Cali               | CA Tigre e o1.5 gols                     | Odd 3.0   | R$   30.00
+#159 | 30/04/2026 10:43 | Jogo de Ouro    | Futebol      | Bragantino x CA River Plate (Arg)        | Primeiro gol Bragantino                  | Odd 2.4   | R$   30.00
+#160 | 30/04/2026 12:19 | Betfair         | Basquete     | Tripla                                   | Jokic, Tatum e KAT marcam 20+ pts cada   | Odd 3.3   | R$   31.00
+#161 | 30/04/2026 16:01 | Superbet        | Basquete     | Minnesota Timberwolves x Denver Nuggets  | Mais de 29.5 pontos (Inc. prorrogaÆo) / | Odd 6.7   | R$   54.00
+#162 | 30/04/2026 16:12 | Donald Bet      | Futebol      | FC Andorra x Albacete                    | FC Andorra / Resultado Final 1x2         | Odd 1.8   | R$   50.00
+#163 | 30/04/2026 16:14 | Betano          | Futebol      | Bol¡var La Paz x Fluminense              | Bol¡var ML, 2+ gols e Under 6.5 cantos H | Odd 3.25  | R$  106.00
+#164 | 30/04/2026 16:36 | Esportiva       | Basquete     | Atlanta Hawks x NY Knicks                | NY Knicks e menos de 54.5 / 1§ quarto 1x | Odd 4.33  | R$   45.00
+#165 | 30/04/2026 16:41 | Esportiva       | Basquete     | Philadelphia 76ers x Boston Celtics      | Boston Celtics / menos de 54.5 / 1§ quar | Odd 3.6   | R$   66.00
+#166 | 30/04/2026 16:45 | Esportiva       | Basquete     | Philadelphia 76ers x Boston Celtics      | Celtics ML HT e Under 109.5 pts HT       | Odd 3.25  | R$   69.00
+#167 | 30/04/2026 16:49 | Esportiva       | Basquete     | Minnesota Timberwolves x Denver Nuggets  | Minnesota Timberwolves / mais de 54.5 /  | Odd 5.0   | R$   45.00
+#168 | 30/04/2026 17:59 | BetMGM          | MMA          | Della Maddalena, Jack x Prates, Carlos   | Carlos Prates vence por KO/TKO           | Odd 2.93  | R$  109.00
+#169 | 30/04/2026 18:32 | Betfair         | Futebol      | Atltico x Macara                        | Empate / Resultado da partida            | Odd 3.1   | R$  125.00
+#170 | 30/04/2026 18:56 | Betnacional     | Futebol      | Botafogo x Remo / Palmeiras x Santos / V | +1.5 gols todos jogos cada / Total de Go | Odd 5.0   | R$   25.00
+#171 | 30/04/2026 19:03 | Betnacional     | Futebol      | Nantes x Olympique Marseille / PSG x Lor | Olympique Marseille Vence, PSG Vence, Mo | Odd 6.5   | R$   25.00
+#172 | 30/04/2026 19:10 | Betnacional     | Futebol      | Nantes x Olympique Marselha / PSG x Lori | Mais de 2.5 gols em todos os jogos Cada  | Odd 6.0   | R$   25.00
+#173 | 30/04/2026 19:14 | Betnacional     | Futebol      | Bayern x Heidenheim / Frankfurt x Hambur | Bayern Vencem / Frankfurt Vencem / W Bre | Odd 10.5  | R$   10.00
+#174 | 30/04/2026 19:19 | McGames         | Futebol      | Leeds United x Burnley                   | Leeds vencer o primeiro tempo / Burnley  | Odd 4.0   | R$   30.00
+#175 | 30/04/2026 20:22 | Jogo de Ouro    | Futebol      | CA Tigre x Amrica de Cali               | CA Tigre ou empate / Mais de 6.5 / Chanc | Odd 2.0   | R$   50.00
+#176 | 30/04/2026 21:27 | Sportingbet     | Futebol      | Hoffenheim x Stuttgart                   | BTTS e over 3.5 gols                     | Odd 2.2   | R$   46.00
+
+========================================================================================================================
+RESUMO DAS PENDENTES
+========================================================================================================================
+Total: 176 apostas
+Volume comprometido: R$ 10,144.00
+Odd media: 3.59
+Stake media: R$ 57.64
+
+--- Por esporte ---
+  Futebol: 112 apostas
+  Basquete: 42 apostas
+  H¢quei no Gelo: 9 apostas
+  Tnis: 5 apostas
+  Beisebol: 4 apostas
+  eSports: 2 apostas
+  Vlei: 1 apostas
+  MMA: 1 apostas
+
+--- Por casa ---
+  Sportingbet: 32 apostas
+  Esportiva: 27 apostas
+  Jogo de Ouro: 16 apostas
+  Novibet: 14 apostas
+  Superbet: 14 apostas
+  Betano: 14 apostas
+  McGames: 10 apostas
+  betpontobet: 10 apostas
+  BetMGM: 8 apostas
+  Betfair: 7 apostas
+  Betnacional: 6 apostas
+  Donald Bet: 4 apostas
+  bet365: 3 apostas
+  KTO: 3 apostas
+  Stake: 3 apostas
+  7K: 2 apostas
+  MultiBet: 1 apostas
+  GoldeBet: 1 apostas
+  EstrelaBet: 1 apostas
+
+--- Por tipster ---
+  Ribamar: 53 apostas
+  paterra: 33 apostas
+  Matheus Pulga: 30 apostas
+  xSuarez: 29 apostas
+  Carlin: 21 apostas
+  Julio Bucci: 6 apostas
+  victylty: 3 apostas
+  Peixe: 1 apostas

@@ -1,0 +1,16 @@
+/* TODO: implementado no Prompt 3 */
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #101820;
+  color: #f5f5f5;
+}
+
+.placeholder {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  gap: 0.5rem;
+}

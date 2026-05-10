@@ -1,0 +1,132 @@
+================================================================================
+ANALISE DOWNSWING - DE R$ 1.100 PARA R$ 600
+================================================================================
+
+1. E NORMAL CAIR DE R$ 1.100 PARA R$ 600?
+================================================================================
+
+Parametros atuais:
+  Odd media: 4.87
+  Taxa acerto: 32.2%
+  Stake media: R$ 40.06
+  EV por stake: 0.57x (ou 22.85 reais)
+
+Volatilidade por aposta (em unidades de stake):
+  Desvio padrao: 2.28x stake
+  Em reais: R$ 91.25 por aposta
+
+Pico registrado nos dados: R$ 1030.66 em 03/05/2026 11:32
+
+Depois do pico:
+  Apostas: 69
+  Reds: 51
+  Perda total: R$ -337.91
+  Maior sequencia de reds: 14
+
+Volatilidade esperada em 50 apostas: ~R$ 645.27
+Queda observada: R$ 337.91
+[NORMAL] A queda esta dentro de 2 desvios padroes (comum em ~95% dos casos)
+
+--- Simulacao Monte Carlo (10.000 simulacoes) ---
+Em 69 apostas simuladas:
+  Mediana do lucro: R$ 1561.27
+  Pior 5%: R$ 283.71
+  Pior 1%: R$ -207.77
+
+  Sua queda de R$ 337.91 esta no percentil 0.6%
+  => INCOMUM. Menos de 5% das simulacoes foram piores.
+
+2. DINHEIRO TRAVADO EM APOSTAS PENDENTES
+================================================================================
+  Apostas pendentes: 8
+  Volume travado: R$ 368.00
+  Stake media pendente: R$ 46.00
+  Isso representa 6.2% do seu volume total
+
+3. ANALISE DE TILT (AUMENTO DE STAKE APOS REDS)
+================================================================================
+  Stake media apos RED: R$ 38.62
+  Stake media apos GREEN: R$ 43.64
+  Stake media apos 2 REDs seguidos: R$ 40.67
+  Stake media geral: R$ 40.06
+
+[OK] Stake se mantem estavel apos red.
+
+4. DESEMPENHO POR SEMANA (TENDENCIA)
+================================================================================
+Semana     | Ap |    Volume |     Lucro |   ROI | TxAc
+-----------------------------------------------------------------
+Semana 18   |  91 | R$ 3305.55 | R$  600.66 |  18.2% | 34.1%
+Semana 19   |  58 | R$ 2663.18 | R$   92.09 |   3.5% | 29.3%
+
+Tendencia: Semana 1 ROI 18.2% -> Ultima semana ROI 3.5%
+[ALERTA] Desempenho piorando ao longo do tempo.
+
+5. DESEMPENHO POR DIA DA SEMANA
+================================================================================
+Dia      | Ap |    Volume |     Lucro |   ROI | TxAc
+-----------------------------------------------------------------
+Seg      |  38 | R$ 1970.90 | R$   95.60 |   4.9% | 31.6%
+Ter      |  20 | R$  692.28 | R$   -3.51 |  -0.5% | 25.0%
+Qui      |  20 | R$  155.15 | R$   81.56 |  52.6% | 35.0%
+Sex      |  35 | R$ 1500.00 | R$  249.16 |  16.6% | 31.4%
+Sab      |  15 | R$  644.00 | R$  501.70 |  77.9% | 53.3%
+Dom      |  21 | R$ 1006.40 | R$ -231.76 | -23.0% | 23.8%
+
+6. SEQUENCIAS DE RED RECENTES (IMPACTO NO DOWNSWING)
+================================================================================
+
+Maiores sequencias de red na historia:
+  #1: 14 reds seguidos
+  #2: 8 reds seguidos
+  #3: 7 reds seguidos
+  #4: 6 reds seguidos
+  #5: 6 reds seguidos
+
+Nas ultimas 50 apostas:
+  #1: 14 reds seguidos
+  #2: 5 reds seguidos
+  #3: 4 reds seguidos
+
+7. PADRAO DE RECUPERACAO (CHASE DE PERDAS)
+================================================================================
+  Oportunidades apos 2 reds: 70
+  Vezes que aumentou stake +30%: 30 (42.9%)
+
+[ALERTA] Em 43% das vezes voce AUMENTA stake apos 2 reds.
+  Isso e chase de perdas e destroi bancas. PARE.
+
+8. VOLUME POR DIA (ACELERANDO EM DIAS RUINS?)
+================================================================================
+  Correlacao Volume vs Lucro do dia: -0.033
+  [OK] Volume e lucro nao tem correlacao forte.
+
+--- Maiores dias de volume ---
+  2026-05-04: 38 apostas, R$ 1970.90 volume, R$ 95.60 lucro
+  2026-05-01: 35 apostas, R$ 1500.00 volume, R$ 249.16 lucro
+  2026-05-03: 21 apostas, R$ 1006.40 volume, R$ -231.76 lucro
+  2026-05-05: 20 apostas, R$ 692.28 volume, R$ -3.51 lucro
+  2026-05-02: 15 apostas, R$ 644.00 volume, R$ 501.70 lucro
+
+9. CONCLUSAO - O QUE VOCE ESTA ERRANDO
+================================================================================
+
+Pico: R$ 1030.66
+Atual: R$ 692.75
+Queda: R$ 337.91
+
+--- Diagnostico da queda ---
+1. [NORMAL] Com odd 4.9 e taxa 32%,
+   quedas de R$ 338 sao ESPERADAS e normais.
+2. [VOLATILIDADE] Voce opera com odds altas (media 4.9).
+   Isso significa SWINGS maiores: sobe rapido, cai rapido.
+3. [ESPERANCA] Se o EV e positivo (0.57x), a longo prazo recupera.
+
+--- Outros erros identificados ---
+
+--- O que fazer AGORA ---
+1. ACEITE que cair de 1100 para 600 e NORMAL com essa volatilidade
+2. NAO aumente stake para tentar recuperar (isso e como cavar mais fundo)
+3. Continue com stakes fixos ou diminua em 20% durante downswings
+4. Foque em Futebol (seu esporte lucrativo) ate voltar ao pico
+5. Se o downswing passar de 40% do lucro pico, PARE por 2-3 dias

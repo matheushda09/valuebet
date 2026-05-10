@@ -1,0 +1,113 @@
+====================================================================================================
+TOP 10 EVENTOS COM MAIOR LUCRO - ABRIL/2026
+====================================================================================================
+
+#1
+  Data:      10/04/2026 20:16
+  Casa:      Betano
+  Esporte:   Basquete
+  Jogo:      Portland Trail Blazers x Los Angeles Clippers
+  Aposta:    Robert Williams III 10+ reb
+  Odd:       6.4
+  Valor:     R$ 162.00
+  Estado:    Ganha
+  Lucro:     R$ 874.80
+
+#2
+  Data:      06/04/2026 12:20
+  Casa:      Betfair
+  Esporte:   Futebol
+  Jogo:      Real Madrid x Bayern de Munique
+  Aposta:    Mbapp 2+ SoT e 2+ faltas sofridas
+  Odd:       6.0
+  Valor:     R$ 80.00
+  Estado:    Ganha
+  Lucro:     R$ 400.00
+
+#3
+  Data:      01/04/2026 20:08
+  Casa:      Betano
+  Esporte:   Basquete
+  Jogo:      Miami Heat x Boston Celtics
+  Aposta:    10+ / 10+ / 4+ / Neemias Queta Total de Rebotes / Neemias Queta Total de pontos / Payton Pritchard T
+  Odd:       6.37
+  Valor:     R$ 74.00
+  Estado:    Ganha
+  Lucro:     R$ 397.38
+
+#4
+  Data:      03/04/2026 18:42
+  Casa:      Superbet
+  Esporte:   MMA
+  Jogo:      Virna Jandiroba x Tabatha Ricci
+  Aposta:    Virna Jandiroba vencer a luta por decisÆo
+  Odd:       2.95
+  Valor:     R$ 203.00
+  Estado:    Ganha
+  Lucro:     R$ 395.85
+
+#5
+  Data:      04/04/2026 08:17
+  Casa:      Esportes da Sorte
+  Esporte:   Futebol
+  Jogo:      Leverkusen x Wolfsburg / Freiburg x Bayern de M. / Bremen x Leipzig / Stuttgart x Dortmund
+  Aposta:    Leverkusen Vencem / Bayern Vencem / Leipzig Vencem / Dortmund Vencem / Resultado Final
+  Odd:       14.2
+  Valor:     R$ 29.00
+  Estado:    Ganha
+  Lucro:     R$ 382.80
+
+#6
+  Data:      07/04/2026 02:06
+  Casa:      Betfair
+  Esporte:   Futebol
+  Jogo:      Macara x America de Cali
+  Aposta:    Empate / Resultado final - 2 Gols de Vantagem
+  Odd:       3.1
+  Valor:     R$ 176.00
+  Estado:    Ganha
+  Lucro:     R$ 369.60
+
+#7
+  Data:      28/04/2026 13:25
+  Casa:      Betano
+  Esporte:   Futebol
+  Jogo:      Paris Saint Germain x Bayern de Munique
+  Aposta:    Ambas marcam no HT
+  Odd:       3.88
+  Valor:     R$ 126.00
+  Estado:    Ganha
+  Lucro:     R$ 362.88
+
+#8
+  Data:      08/04/2026 02:28
+  Casa:      Betano
+  Esporte:   Tnis
+  Jogo:      JoÆo Fonseca x Arthur Rinderknech
+  Aposta:    Ambos ganham um set e JoÆo Fonseca vence a partida
+  Odd:       4.3
+  Valor:     R$ 108.00
+  Estado:    Ganha
+  Lucro:     R$ 356.40
+
+#9
+  Data:      21/04/2026 00:27
+  Casa:      7K
+  Esporte:   eSports
+  Jogo:      Virtus pro x MOUZ
+  Aposta:    Menos de 47.5 / Total de Mortes / Mapa 1
+  Odd:       2.59
+  Valor:     R$ 201.00
+  Estado:    Ganha
+  Lucro:     R$ 319.59
+
+#10
+  Data:      16/04/2026 18:16
+  Casa:      Betano
+  Esporte:   Futebol
+  Jogo:      Flamengo x Independiente Medellin
+  Aposta:    Flamengo marca 2+ gols HT
+  Odd:       3.03
+  Valor:     R$ 153.00
+  Estado:    Ganha
+  Lucro:     R$ 310.59

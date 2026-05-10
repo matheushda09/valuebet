@@ -1,0 +1,208 @@
+====================================================================================================
+RELATORIO COMPLETO - ANALISE DE DESEMPENHO DO USUARIO
+Benchmark: PeixeEsperto vs Casebre | Dados do Usuario
+====================================================================================================
+
+1. RESUMO GERAL DO USUARIO
+====================================================================================================
+Total apostas (concluidas):  149
+Volume total:                R$ 5,968.73
+Lucro/Prejuizo:              R$ 692.75
+ROI:                         11.61%
+Taxa de acerto:              32.21% (48G / 101R)
+Odd media:                   4.87
+Stake media:                 R$ 40.06
+
+--- Distribuicao por mes ---
+  2026-04: 20 apostas | R$ 155.15 | Lucro R$ 81.56 | ROI 52.57% | TxAc 35.0%
+  2026-05: 129 apostas | R$ 5,813.58 | Lucro R$ 611.19 | ROI 10.51% | TxAc 31.8%
+
+2. DESEMPENHO POR TIPSTER (NA SUA PLANILHA)
+====================================================================================================
+
+PeixeEsperto:
+  Apostas:      30 (7G / 23R)
+  Volume:       R$ 1,361.88
+  Lucro:        R$ -175.36
+  ROI:          -12.88%
+  Taxa acerto:  23.33%
+  Odd media:    5.01
+  Stake media:  R$ 45.40
+
+Casebre:
+  Apostas:      28 (10G / 18R)
+  Volume:       R$ 1,230.30
+  Lucro:        R$ 338.45
+  ROI:          27.51%
+  Taxa acerto:  35.71%
+  Odd media:    4.89
+  Stake media:  R$ 43.94
+
+3. BENCHMARK: SEU DESEMPENHO vs DESEMPENHO REAL DOS TIPSTERS
+====================================================================================================
+
+--- PEIXEESPERTO ---
+Metrica         | Tipster Real    | Sua Copia       | Diferenca      
+-----------------------------------------------------------------
+ROI             |          13.04% |         -12.88% |         -25.92%
+Taxa_Acerto     |          34.70% |          23.33% |         -11.37%
+Odd_Media       |           3.52% |           5.01% |          +1.49%
+
+4. ANALISE DE SEQUENCIAS
+====================================================================================================
+Total sequencias:     59
+Maior seq Perdida:    14
+Maior seq Ganha:      8
+Media seq Perdida:    3.37
+Media seq Ganha:      1.66
+
+Runs Test: Z = -1.33
+Aleatorio
+
+5. STAKES E GESTAO DE BANCA
+====================================================================================================
+Maior stake:    R$ 150.00
+Menor stake:    R$ 1.00
+Media:          R$ 40.06
+Mediana:        R$ 31.00
+Desvio padrao:  R$ 30.53
+P25:            R$ 20.00
+P75:            R$ 50.00
+P90:            R$ 79.00
+P95:            R$ 100.00
+
+Distribuicao de stakes:
+    ate 10:   26 (17.45%)
+     10-25:   37 (24.83%)
+     25-50:   52 (34.90%)
+    50-100:   27 (18.12%)
+   100-200:    7 ( 4.70%)
+   200-500:    0 ( 0.00%)
+      500+:    0 ( 0.00%)
+
+6. ANALISE DE ODDS
+====================================================================================================
+Maior odd:    20.00
+Menor odd:    1.60
+Media:        4.87
+Mediana:      4.00
+Moda:         4.0
+Desvio:       3.41
+
+Distribuicao por faixa:
+  Odd   <1.5:    0 ( 0.00%) | TxAc:  0.00%
+  Odd  1.5-2:    5 ( 3.36%) | TxAc: 60.00%
+  Odd  2-2.5:   12 ( 8.05%) | TxAc: 75.00%
+  Odd  2.5-3:   29 (19.46%) | TxAc: 51.72%
+  Odd    3-4:   37 (24.83%) | TxAc: 18.92%
+  Odd    4-5:   27 (18.12%) | TxAc: 29.63%
+  Odd    5-7:   22 (14.77%) | TxAc: 13.64%
+  Odd   7-10:    5 ( 3.36%) | TxAc: 20.00%
+  Odd    10+:   12 ( 8.05%) | TxAc: 16.67%
+
+7. ANALISE DE LUCROS E PREJUIZOS
+====================================================================================================
+Maior lucro:     R$ 262.80
+Maior prejuizo:  R$ -150.00
+Media:           R$ 4.65
+Mediana:         R$ -16.00
+Desvio padrao:   R$ 77.62
+
+Distribuicao de lucros:
+         <-100:    5 ( 3.36%)
+    -100 a -50:   30 (20.13%)
+     -50 a -25:   33 (22.15%)
+       -25 a 0:   33 (22.15%)
+        0 a 25:    6 ( 4.03%)
+       25 a 50:    8 ( 5.37%)
+      50 a 100:   14 ( 9.40%)
+     100 a 200:   17 (11.41%)
+          200+:    3 ( 2.01%)
+
+8. TOP 10 MAIORES LUCROS
+====================================================================================================
+# 1 | 02/05/2026 19:04 | nan          | Odd   2.8 | R$ 146.00 | Lucro R$  262.80
+# 2 | 04/05/2026 11:32 | PeixeEsperto | Odd   2.6 | R$ 150.00 | Lucro R$  247.50
+# 3 | 01/05/2026 23:23 | nan          | Odd   5.3 | R$  50.00 | Lucro R$  215.00
+# 4 | 04/05/2026 18:19 | PeixeEsperto | Odd   9.0 | R$  25.00 | Lucro R$  200.00
+# 5 | 01/05/2026 23:22 | nan          | Odd   5.0 | R$  50.00 | Lucro R$  200.00
+# 6 | 01/05/2026 15:34 | nan          | Odd   4.3 | R$  52.00 | Lucro R$  173.16
+# 7 | 05/05/2026 10:01 | Casebre      | Odd   2.7 | R$ 100.00 | Lucro R$  171.00
+# 8 | 04/05/2026 08:59 | Casebre      | Odd   4.3 | R$  50.00 | Lucro R$  166.50
+# 9 | 03/05/2026 15:22 | nan          | Odd  12.5 | R$  14.00 | Lucro R$  161.00
+#10 | 03/05/2026 11:07 | nan          | Odd   2.5 | R$ 101.00 | Lucro R$  156.55
+
+9. TOP 10 MAIORES PREJUIZOS
+====================================================================================================
+# 1 | 04/05/2026 15:38 | nan          | Odd   3.0 | R$ 150.00 | Preju R$ -150.00
+# 2 | 03/05/2026 18:29 | nan          | Odd   3.2 | R$ 121.00 | Preju R$ -121.00
+# 3 | 03/05/2026 14:14 | nan          | Odd   3.5 | R$ 103.00 | Preju R$ -103.00
+# 4 | 04/05/2026 12:25 | PeixeEsperto | Odd   3.6 | R$ 102.00 | Preju R$ -102.00
+# 5 | 04/05/2026 20:54 | PeixeEsperto | Odd   4.1 | R$ 100.00 | Preju R$ -100.00
+# 6 | 04/05/2026 08:50 | PeixeEsperto | Odd   2.9 | R$  99.00 | Preju R$  -99.00
+# 7 | 01/05/2026 15:35 | nan          | Odd   3.1 | R$  92.00 | Preju R$  -92.00
+# 8 | 01/05/2026 01:05 | nan          | Odd   2.9 | R$  85.00 | Preju R$  -85.00
+# 9 | 04/05/2026 17:26 | Casebre      | Odd   7.0 | R$  82.00 | Preju R$  -82.00
+#10 | 04/05/2026 18:21 | PeixeEsperto | Odd   4.3 | R$  79.00 | Preju R$  -79.00
+
+10. DESEMPENHO POR CASA
+====================================================================================================
+Casa                 | Ap |    Volume |     Lucro |   ROI | TxAc |  Odd
+---------------------------------------------------------------------------
+Esportiva            |  22 | R$  578.72 | R$  155.09 |  26.8% | 27.3% | 4.73
+Betano               |  20 | R$ 1351.28 | R$  737.14 |  54.6% | 55.0% | 3.11
+SportingBet          |  18 | R$  788.64 | R$  383.91 |  48.7% | 44.4% | 4.32
+Betnacional          |  13 | R$  166.93 | R$  329.32 | 197.3% | 23.1% | 10.81
+Novibet              |  12 | R$  365.00 | R$ -179.70 | -49.2% | 25.0% | 3.83
+Esportes da Sorte    |   9 | R$  399.66 | R$ -100.91 | -25.2% | 22.2% | 6.47
+BetMGM               |   8 | R$  422.00 | R$ -422.00 | -100.0% |  0.0% | 3.76
+Superbet             |   8 | R$  535.00 | R$ -337.60 | -63.1% | 12.5% | 3.66
+DonaldBet            |   8 | R$  138.90 | R$   91.75 |  66.1% | 62.5% | 2.23
+Lottu                |   7 | R$  255.00 | R$   35.00 |  13.7% | 28.6% | 4.62
+BetFair              |   7 | R$  331.60 | R$   25.56 |   7.7% | 28.6% | 3.90
+Betsson              |   2 | R$   70.00 | R$   85.25 | 121.8% | 50.0% | 3.80
+EstrelaBet           |   2 | R$   99.00 | R$  -99.00 | -100.0% |  0.0% | 4.50
+Bet365               |   2 | R$  150.00 | R$    0.00 |   0.0% | 50.0% | 3.56
+BetPix365            |   1 | R$   10.00 | R$  -10.00 | -100.0% |  0.0% | 4.00
+4Win                 |   1 | R$   10.00 | R$   30.00 | 300.0% | 100.0% | 4.00
+BetVIP               |   1 | R$    1.00 | R$   -1.00 | -100.0% |  0.0% | 15.00
+KTO                  |   1 | R$   25.00 | R$  -25.00 | -100.0% |  0.0% | 3.00
+GoldeBet             |   1 | R$   79.00 | R$  -79.00 | -100.0% |  0.0% | 4.33
+Versus               |   1 | R$  100.00 | R$  137.50 | 137.5% | 100.0% | 2.38
+Interbet             |   1 | R$    5.00 | R$   -5.00 | -100.0% |  0.0% | 20.00
+Vupi                 |   1 | R$   50.00 | R$  -50.00 | -100.0% |  0.0% | 9.00
+OleyBet              |   1 | R$   10.00 | R$  -10.00 | -100.0% |  0.0% | 7.50
+
+11. DESEMPENHO POR ESPORTE
+====================================================================================================
+Esporte              | Ap |    Volume |     Lucro |   ROI | TxAc |  Odd
+---------------------------------------------------------------------------
+Futebol              | 111 | R$ 4357.57 | R$ 1309.03 |  30.0% | 36.0% | 5.18
+Basquetebol          |  24 | R$  992.52 | R$ -427.14 | -43.0% | 16.7% | 4.08
+TÃ©nis               |   6 | R$  253.40 | R$  -63.90 | -25.2% | 33.3% | 3.48
+Beisebol             |   3 | R$  124.00 | R$  -16.00 | -12.9% | 33.3% | 4.70
+MMA                  |   3 | R$  182.00 | R$  -50.00 | -27.5% | 33.3% | 3.20
+HÃ³quei no gelo      |   2 | R$   59.24 | R$  -59.24 | -100.0% |  0.0% | 4.45
+
+12. INSIGHTS E RECOMENDACOES PARA OTIMIZACAO
+====================================================================================================
+
+--- Pontos Fortes ---
+[OK] ROI positivo: 11.61% (voce esta lucrando)
+[OK] Taxa de acerto solida: 32.2%
+[OK] ROI acima da meta de 8%: 11.61%
+
+--- Pontos de Atencao ---
+[ALERTA] Maior sequencia de reds: 14 (prepare-se psicologicamente)
+
+--- Gaps vs Tipsters ---
+[ALERTA] Seu ROI seguindo Peixe (-12.9%) esta ABAIXO do ROI real dele (13.0%)
+   Possiveis causas: stakes diferentes, limites de casas, ou apostas em momentos diferentes
+[ALERTA] Sua taxa de acerto (23.3%) < taxa do Peixe (34.7%)
+
+--- Recomendacoes ---
+1. Aumente stakes gradativamente se a banca permite
+2. Foque no tipster com melhor ROI (verificar quem esta performando)
+3. Diversifique casas de apostas para evitar limitacoes
+4. Registre closing odds para medir edge real
+5. Mantenha disciplina em sequencias de reds

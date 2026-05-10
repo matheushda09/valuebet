@@ -1,0 +1,126 @@
+====================================================================================================
+SORTEIO DE 10 APOSTAS ALEATORIAS - ABRIL/2026
+INSTRUCAO: Vá ao Telegram e procure por essas apostas no histórico do grupo/canal.
+Verifique: (1) se a mensagem existe, (2) se foi enviada ANTES do jogo,
+           (3) se a odd bate, (4) se o resultado (Green/Red) bate.
+====================================================================================================
+
+#1 | ID interno: 1079
+  Data/Hora:  09/04/2026 10:55
+  Casa:       Sportingbet
+  Esporte:    Basquete
+  Jogo:       Dupla
+  Aposta:     Pacers e Celtics vencem
+  Odd:        4.6
+  Valor:      R$ 35.00
+  Estado:     Perdida
+  Lucro:      R$ -35.00
+----------------------------------------------------------------------------------------------------
+
+#2 | ID interno: 240
+  Data/Hora:  25/04/2026 15:49
+  Casa:       EstrelaBet
+  Esporte:    Futebol
+  Jogo:       Bahia x Santos / Remo x Cruzeiro / Botafogo x Internacional
+  Aposta:     Over 0.5 gols no primeiro tempo dos 3 jogos / Total de Gols
+  Odd:        3.5
+  Valor:      R$ 20.00
+  Estado:     Perdida
+  Lucro:      R$ -20.00
+----------------------------------------------------------------------------------------------------
+
+#3 | ID interno: 715
+  Data/Hora:  16/04/2026 09:34
+  Casa:       Esportiva
+  Esporte:    Futebol
+  Jogo:       CA Tigre x CSD Macara
+  Aposta:     Tigre ML, over 2.5 gols e 3.5 cards
+  Odd:        5.0
+  Valor:      R$ 22.00
+  Estado:     Perdida
+  Lucro:      R$ -22.00
+----------------------------------------------------------------------------------------------------
+
+#4 | ID interno: 1236
+  Data/Hora:  06/04/2026 14:43
+  Casa:       Bateu
+  Esporte:    Futebol
+  Jogo:       Real Madrid x Bayern de Munique
+  Aposta:     Sim / Ambas equipes marcam
+  Odd:        1.52
+  Valor:      R$ 198.00
+  Estado:     Ganha
+  Lucro:      R$ 102.96
+----------------------------------------------------------------------------------------------------
+
+#5 | ID interno: 1195
+  Data/Hora:  07/04/2026 10:21
+  Casa:       MultiBet
+  Esporte:    Futebol
+  Jogo:       Real Madrid x Bayern de Munique
+  Aposta:     Real ou Bayern HT, o3.5 gols, o9.5 cantos e Mbappe marca
+  Odd:        10.0
+  Valor:      R$ 10.00
+  Estado:     Perdida
+  Lucro:      R$ -10.00
+----------------------------------------------------------------------------------------------------
+
+#6 | ID interno: 1046
+  Data/Hora:  10/04/2026 03:45
+  Casa:       Betano
+  Esporte:    Futebol
+  Jogo:       Crici£ma x Botafogo x SP
+  Aposta:     Ambas equipes Marcam: Sim & Total de Gols Mais/Menos: Mais de 2.5
+  Odd:        3.35
+  Valor:      R$ 59.00
+  Estado:     Perdida
+  Lucro:      R$ -59.00
+----------------------------------------------------------------------------------------------------
+
+#7 | ID interno: 1126
+  Data/Hora:  08/04/2026 15:20
+  Casa:       Vupi
+  Esporte:    Futebol
+  Jogo:       Paris St x Germain x Liverpool
+  Aposta:     Marcar gol ou dar assistncia Ousmane Dembele Mais de 0.5 / Jogador para Marcar ou Dar Assistncia
+  Odd:        2.0
+  Valor:      R$ 10.00
+  Estado:     Perdida
+  Lucro:      R$ -10.00
+----------------------------------------------------------------------------------------------------
+
+#8 | ID interno: 978
+  Data/Hora:  11/04/2026 05:33
+  Casa:       Betnacional
+  Esporte:    Futebol
+  Jogo:       Arsenal x Bournemouth / Brentford x Everton / Burnley x Brighton / Liverpool x Fulham
+  Aposta:     Mais de 2.5 / Mais de 2.5 / Mais de 2.5 / Mais de 2.5 / Total de Gols / Total de Gols / Total de Gol
+  Odd:        10.0
+  Valor:      R$ 10.00
+  Estado:     Perdida
+  Lucro:      R$ -10.00
+----------------------------------------------------------------------------------------------------
+
+#9 | ID interno: 1238
+  Data/Hora:  06/04/2026 14:31
+  Casa:       Bateu
+  Esporte:    Futebol
+  Jogo:       Napoli x AC Milan
+  Aposta:     Napoli ou empate / Chance dupla
+  Odd:        1.45
+  Valor:      R$ 166.00
+  Estado:     Ganha
+  Lucro:      R$ 74.70
+----------------------------------------------------------------------------------------------------
+
+#10 | ID interno: 1142
+  Data/Hora:  08/04/2026 09:38
+  Casa:       Esportiva
+  Esporte:    Futebol
+  Jogo:       Sporting Cristal x Cerro Porte¤o
+  Aposta:     BTTS, o3.5 cards e 3.5 cantos HT
+  Odd:        4.6
+  Valor:      R$ 50.00
+  Estado:     Perdida
+  Lucro:      R$ -50.00
+----------------------------------------------------------------------------------------------------

@@ -1,0 +1,120 @@
+#1
+  Data:    23/02/2026 12:21
+  Tipster: marcos paulo
+  Casa:    Esportiva
+  Esporte: Futebol
+  Jogo:    Deportivo Alavs x Girona FC
+  Aposta:  Mais de 11.5 / Total (mais/menos) Chutes Deportivo Alavs
+  Odd:     1.65
+  Valor:   R$ 107.00
+  Estado:  Ganha
+  Lucro:   R$ 69.55
+
+#2
+  Data:    01/02/2026 02:25
+  Tipster: xSuarez
+  Casa:    Superbet
+  Esporte: Futebol
+  Jogo:    Flamengo x PSG / PSG x Fluminense
+  Aposta:  Flamengo vencer a partida / PSG vencer a partida / Fluminense vencer a partida / Resultado Final / R
+  Odd:     10.5
+  Valor:   R$ 29.00
+  Estado:  Perdida
+  Lucro:   R$ -29.00
+
+#3
+  Data:    19/02/2026 17:42
+  Tipster: Carlin
+  Casa:    Donald Bet
+  Esporte: Futebol
+  Jogo:    CF Estrela da Amadora x CD Tondela
+  Aposta:  Sim / Ambos os Times Marcam
+  Odd:     2.16
+  Valor:   R$ 50.00
+  Estado:  Perdida
+  Lucro:   R$ -50.00
+
+#4
+  Data:    11/02/2026 11:51
+  Tipster: Matheus Pulga
+  Casa:    Sportingbet
+  Esporte: Basquete
+  Jogo:    New Orleans Pelicans x Denver Nuggets x Oklahoma City Thunder
+  Aposta:  New Orleans Pelicans, Denver Nuggets e Oklahoma City Thunder vencem
+  Odd:     3.5
+  Valor:   R$ 74.00
+  Estado:  Perdida
+  Lucro:   R$ -74.00
+
+#5
+  Data:    12/02/2026 18:20
+  Tipster: paterra
+  Casa:    KTO
+  Esporte: Futebol
+  Jogo:    Western Sydney Wanderers x Wellington Phoenix
+  Aposta:  Wellington Phoenix / Resultado Final
+  Odd:     5.8
+  Valor:   R$ 31.00
+  Estado:  Perdida
+  Lucro:   R$ -31.00
+
+#6
+  Data:    20/02/2026 13:11
+  Tipster: Ribamar
+  Casa:    Sportingbet
+  Esporte: Basquete
+  Jogo:    Dupla
+  Aposta:  Baskonia e Barcelona vencem
+  Odd:     2.2
+  Valor:   R$ 26.00
+  Estado:  Ganha
+  Lucro:   R$ 31.20
+
+#7
+  Data:    02/02/2026 04:47
+  Tipster: xSuarez
+  Casa:    Betano
+  Esporte: Futebol
+  Jogo:    Sunderland x Burnley
+  Aposta:  Sunderland ML e o2.5
+  Odd:     3.9
+  Valor:   R$ 82.00
+  Estado:  Ganha
+  Lucro:   R$ 237.80
+
+#8
+  Data:    28/02/2026 09:04
+  Tipster: Matheus Pulga
+  Casa:    Sportingbet
+  Esporte: Futebol
+  Jogo:    Multipla
+  Aposta:  Como, Napoli e Inter ML
+  Odd:     3.25
+  Valor:   R$ 36.00
+  Estado:  Ganha
+  Lucro:   R$ 81.00
+
+#9
+  Data:    05/02/2026 12:52
+  Tipster: Ribamar
+  Casa:    Sportingbet
+  Esporte: Futebol
+  Jogo:    New York Rangers x Carolina Hurricanes
+  Aposta:  Sebastian Aho 4+ SoT
+  Odd:     6.3
+  Valor:   R$ 33.00
+  Estado:  Perdida
+  Lucro:   R$ -33.00
+
+#10
+  Data:    28/02/2026 23:16
+  Tipster: Julio Bucci
+  Casa:    Lottoland
+  Esporte: Futebol
+  Jogo:    Ansan x Cheonan Skywalkers
+  Aposta:  Cheonan Skywalkers / Vencedor
+  Odd:     1.66
+  Valor:   R$ 233.00
+  Estado:  Ganha
+  Lucro:   R$ 153.78
+

@@ -1,0 +1,408 @@
+====================================================================================================
+AUDITORIA COMPLETA - MARCO/2026
+====================================================================================================
+
+Total registros no arquivo: 1616
+Registros de Marco/2026: 1616
+Distribuicao de Estado:
+Estado
+Perdida           1085
+Ganha              518
+Empate/Anulada      10
+Pendente             3
+Name: count, dtype: int64
+
+Apostas concluidas (Ganha/Perdida): 1603
+
+====================================================================================================
+1. RESUMO GERAL
+====================================================================================================
+Total apostas:        1603
+Volume apostado:      R$ 129,470.00
+Lucro total:          R$ 10,965.61
+ROI:                  8.47%
+Taxa acerto:          32.31% (518G / 1085R)
+Odd media:            4.53
+Odd mediana:          3.70
+Stake media:          R$ 80.77
+Stake mediana:        R$ 57.00
+
+====================================================================================================
+2. CONSISTENCIA DE CALCULO MANUAL
+====================================================================================================
+Consistentes:     964 (60.14%)
+Inconsistentes:   639 (39.86%)
+
+Top 10 inconsistencias:
+  2026-03-25 12:19:36 | Brasil x França                | Ganha   | Odd:2.0   | Val:R$1358.0  | Lucro:R$20.03    | Esp:R$1358.0   | Dif:R$-1337.97
+  2026-03-04 13:10:42 | New York Islanders x Anaheim D | Ganha   | Odd:4.0   | Val:R$495.0   | Lucro:R$212.64   | Esp:R$1485.0   | Dif:R$-1272.3600000000001
+  2026-03-02 20:21:05 | Madureira x Flamengo           | Ganha   | Odd:3.55  | Val:R$473.00000000000006 | Lucro:R$147.64   | Esp:R$1206.15  | Dif:R$-1058.5100000000002
+  2026-03-05 12:10:32 | Lyon x Lens                    | Ganha   | Odd:2.0   | Val:R$1024.0  | Lucro:R$50.0     | Esp:R$1024.0   | Dif:R$-974.0  
+  2026-03-31 14:20:14 | Brasil x Croácia               | Ganha   | Odd:2.5   | Val:R$666.0   | Lucro:R$38.0     | Esp:R$999.0    | Dif:R$-961.0  
+  2026-03-26 16:06:23 | Brasil x França                | Perdida | Odd:2.0   | Val:R$910.0   | Lucro:R$-25.0    | Esp:R$-910.0   | Dif:R$885.0   
+  2026-03-17 08:34:16 | Sporting x Bodo/Glimt          | Ganha   | Odd:2.0   | Val:R$802.9999999999999 | Lucro:R$50.0     | Esp:R$802.9999999999999 | Dif:R$-752.9999999999999
+  2026-03-17 18:54:03 | Liverpool x Galatasaray        | Ganha   | Odd:2.25  | Val:R$594.0   | Lucro:R$25.0     | Esp:R$742.5    | Dif:R$-717.5  
+  2026-03-17 13:31:02 | Manchester City x Real Madrid  | Ganha   | Odd:1.5   | Val:R$1470.0  | Lucro:R$25.5     | Esp:R$735.0    | Dif:R$-709.5  
+  2026-03-26 16:10:27 | Brasil x França                | Perdida | Odd:2.5   | Val:R$691.0   | Lucro:R$-10.0    | Esp:R$-691.0   | Dif:R$681.0   
+
+====================================================================================================
+3. ANALISE DE FREQUENCIA DE ODDS
+====================================================================================================
+Odds redondas:    619 (38.62%)
+Odds naturais:    984 (61.38%)
+
+Top 20 odds mais frequentes:
+Odd_num
+4.00    67
+5.00    50
+4.50    48
+3.00    43
+2.50    34
+3.50    34
+4.80    33
+6.00    29
+3.60    25
+2.80    25
+4.20    23
+3.65    22
+5.20    21
+4.40    20
+5.50    20
+2.00    20
+4.30    19
+3.30    19
+2.90    19
+3.75    19
+Name: count, dtype: int64
+
+Casas decimais:
+Odd_num
+1    60.69869
+2    39.30131
+Name: proportion, dtype: float64
+
+Odds inteiras: 300 (18.71%)
+
+====================================================================================================
+4. LEI DE NEWCOMB-BENFORD
+====================================================================================================
+Digito | Obs (%) | Benford (%) | Diferenca
+-------------------------------------------------------
+  1    |  22.83%  |   30.10%    |  -7.27%
+  2    |  20.90%  |   17.61%    |  +3.29%
+  3    |  14.91%  |   12.49%    |  +2.42%
+  4    |   8.92%  |    9.69%    |  -0.77%
+  5    |  13.54%  |    7.92%    |  +5.62%
+  6    |   6.55%  |    6.69%    |  -0.14%
+  7    |   4.37%  |    5.80%    |  -1.43%
+  8    |   4.24%  |    5.12%    |  -0.87%
+  9    |   3.74%  |    4.58%    |  -0.83%
+
+Chi-quadrado: 120.93 (limite p=0,05: 15,51)
+
+====================================================================================================
+5. PADRAO DE VARIANCIA - SEQUENCIAS
+====================================================================================================
+Total sequencias:     697
+Seq Red:              348
+Seq Green:            349
+Maior seq Red:        17
+Maior seq Green:      6
+Media seq Red:        3.12
+Media seq Green:      1.48
+
+--- Distribuicao sequencias RED ---
+   1 Red(s): 112 ocorrencias
+   2 Red(s):  68 ocorrencias
+   3 Red(s):  60 ocorrencias
+   4 Red(s):  33 ocorrencias
+   5 Red(s):  31 ocorrencias
+   6 Red(s):  14 ocorrencias
+   7 Red(s):   5 ocorrencias
+   8 Red(s):   5 ocorrencias
+   9 Red(s):   9 ocorrencias
+  10 Red(s):   5 ocorrencias
+  11 Red(s):   1 ocorrencias
+  12 Red(s):   1 ocorrencias
+  13 Red(s):   2 ocorrencias
+  14 Red(s):   1 ocorrencias
+  17 Red(s):   1 ocorrencias
+
+--- Distribuicao sequencias GREEN ---
+   1 Green(s): 239 ocorrencias
+   2 Green(s):  70 ocorrencias
+   3 Green(s):  26 ocorrencias
+   4 Green(s):  10 ocorrencias
+   5 Green(s):   3 ocorrencias
+   6 Green(s):   1 ocorrencias
+
+Expectativa teorica (odd 4.53):
+  Prob Green: 22.10% | Prob Red: 77.90%
+  Taxa observada: 32.31%
+
+--- Probabilidade sequencias RED ---
+  >= 3 Reds: Obs=168 | Esp~164.5 | P=47.2741%
+  >= 5 Reds: Obs=75 | Esp~99.8 | P=28.6884%
+  >= 7 Reds: Obs=30 | Esp~60.6 | P=17.4096%
+  >= 10 Reds: Obs=11 | Esp~28.6 | P=8.2302%
+  >= 15 Reds: Obs=1 | Esp~8.2 | P=2.3611%
+
+--- RUNS TEST ---
+Runs observado: 697 | Esperado: 702.22 | Z: -0.30
+RESULTADO: Padrao ALEATORIO
+
+====================================================================================================
+6. ANALISE DE STAKES
+====================================================================================================
+Maior stake:    R$ 1,470.00
+Menor stake:    R$ 10.00
+Media:          R$ 80.77
+Mediana:        R$ 57.00
+Desvio padrao:  R$ 94.30
+P25:            R$ 33.00
+P75:            R$ 95.00
+P90:            R$ 150.80
+P95:            R$ 198.40
+
+Distribuicao de stakes:
+    ate 10:    5 ( 0.31%)
+     10-25:  203 (12.66%)
+     25-50:  504 (31.44%)
+    50-100:  519 (32.38%)
+   100-200:  292 (18.22%)
+   200-500:   67 ( 4.18%)
+  500-1000:   10 ( 0.62%)
+     1000+:    3 ( 0.19%)
+
+====================================================================================================
+7. ANALISE DE LUCROS E PREJUIZOS
+====================================================================================================
+Maior lucro:     R$ 1,302.00
+Maior prejuizo:  R$ -353.00
+Media:           R$ 6.84
+Mediana:         R$ -25.00
+Desvio padrao:   R$ 107.52
+
+Distribuicao de lucros:
+         <-200:   10 ( 0.62%)
+   -200 a -100:   90 ( 5.61%)
+    -100 a -50:  342 (21.33%)
+     -50 a -25:  435 (27.14%)
+       -25 a 0:  208 (12.98%)
+        0 a 25:   18 ( 1.12%)
+       25 a 50:   92 ( 5.74%)
+      50 a 100:  159 ( 9.92%)
+     100 a 200:  154 ( 9.61%)
+     200 a 500:   88 ( 5.49%)
+          500+:    7 ( 0.44%)
+
+====================================================================================================
+8. TOP 10 MAIORES LUCROS
+====================================================================================================
+# 1 | 2026-03-23 17:19:05 | Philadelphia 76ers x Oklahoma  | Odd 8.75  | R$  168.00 | Lucro R$ 1,302.00
+# 2 | 2026-03-22 00:41:22 | Vasco da Gama x Grêmio / Lyon  | Odd 6.15  | R$  137.00 | Lucro R$   705.55
+# 3 | 2026-03-27 18:25:09 | Denver Nuggets x Utah Jazz     | Odd 8.0   | R$   98.00 | Lucro R$   686.00
+# 4 | 2026-03-17 18:43:36 | Orlando Magic x Oklahoma City  | Odd 8.88  | R$   80.00 | Lucro R$   630.40
+# 5 | 2026-03-04 21:38:54 | Aluminij x NK Celje            | Odd 6.4   | R$  109.00 | Lucro R$   588.60
+# 6 | 2026-03-19 20:13:01 | Miami Heat x LA Lakers         | Odd 6.4   | R$  102.00 | Lucro R$   550.80
+# 7 | 2026-03-22 15:16:08 | NY Knicks x Washington Wizards | Odd 7.4   | R$   80.00 | Lucro R$   512.00
+# 8 | 2026-03-22 13:38:01 | Corinthians x Flamengo         | Odd 3.28  | R$  212.00 | Lucro R$   483.36
+# 9 | 2026-03-19 10:23:12 | Betis x Panathinaikos          | Odd 3.75  | R$  168.00 | Lucro R$   462.00
+#10 | 2026-03-14 16:20:24 | Tripla                         | Odd 4.5   | R$  132.00 | Lucro R$   462.00
+
+====================================================================================================
+9. TOP 10 MAIORES PREJUIZOS
+====================================================================================================
+# 1 | 2026-03-10 22:25:57 | Turk Telekom x Buducnost       | Odd 2.8   | R$  353.00 | Preju R$  -353.00
+# 2 | 2026-03-19 12:26:03 | Flamengo x Remo                | Odd 3.76  | R$  294.00 | Preju R$  -294.00
+# 3 | 2026-03-17 19:50:59 | Palmeiras x Botafogo           | Odd 1.69  | R$  292.00 | Preju R$  -292.00
+# 4 | 2026-03-25 20:28:45 | Golden State Warriors x Brookl | Odd 2.52  | R$  287.00 | Preju R$  -287.00
+# 5 | 2026-03-04 20:12:05 | NY Knicks x Oklahoma City Thun | Odd 4.1   | R$  278.00 | Preju R$  -250.00
+# 6 | 2026-03-28 00:29:04 | PAOK x Aris x AEK              | Odd 2.95  | R$  248.00 | Preju R$  -248.00
+# 7 | 2026-03-01 16:31:38 | Atlanta Hawks x Portland Trail | Odd 1.95  | R$  248.00 | Preju R$  -248.00
+# 8 | 2026-03-05 21:13:24 | CODM Meknes x Ittihad de Tange | Odd 2.9   | R$  219.00 | Preju R$  -219.00
+# 9 | 2026-03-04 11:50:26 | Manchester City x Nottingham F | Odd 1.5   | R$  213.00 | Preju R$  -213.00
+#10 | 2026-03-17 23:07:20 | Besiktas x Hapoel Jerusalem    | Odd 2.05  | R$  202.00 | Preju R$  -202.00
+
+====================================================================================================
+10. TOP 10 MAIORES STAKES
+====================================================================================================
+# 1 | 2026-03-17 13:31:02 | Manchester City x Real Madrid  | R$ 1,470.00 | Ganha   | Result R$    25.50
+# 2 | 2026-03-25 12:19:36 | Brasil x França                | R$ 1,358.00 | Ganha   | Result R$    20.03
+# 3 | 2026-03-05 12:10:32 | Lyon x Lens                    | R$ 1,024.00 | Ganha   | Result R$    50.00
+# 4 | 2026-03-26 16:06:23 | Brasil x França                | R$  910.00 | Perdida | Result R$   -25.00
+# 5 | 2026-03-17 08:34:16 | Sporting x Bodo/Glimt          | R$  803.00 | Ganha   | Result R$    50.00
+# 6 | 2026-03-08 11:45:32 | Milan x Inter de Milão         | R$  695.00 | Ganha   | Result R$    25.00
+# 7 | 2026-03-26 16:10:27 | Brasil x França                | R$  691.00 | Perdida | Result R$   -10.00
+# 8 | 2026-03-30 23:29:03 | Brasil x Croácia               | R$  679.00 | Perdida | Result R$   -25.00
+# 9 | 2026-03-20 10:29:29 | Corinthians x Flamengo         | R$  677.00 | Ganha   | Result R$    30.00
+#10 | 2026-03-31 14:20:14 | Brasil x Croácia               | R$  666.00 | Ganha   | Result R$    38.00
+
+====================================================================================================
+11. ANALISE POR CASA DE APOSTAS
+====================================================================================================
+Casa               |  Ap |    Volume |     Lucro |   ROI | TxAc |  Odd
+---------------------------------------------------------------------------
+Sportingbet        | 253 | R$ 23,339.00 | R$ -27.36 | -0.1% | 26.9% | 5.50
+Betano             | 149 | R$ 14,562.00 | R$ 2,920.15 | 20.1% | 33.6% | 4.35
+Esportiva          | 178 | R$ 11,812.00 | R$ 1,076.66 |  9.1% | 28.7% | 4.50
+Superbet           | 147 | R$ 10,319.00 | R$ 2,776.33 | 26.9% | 36.1% | 5.01
+Novibet            | 126 | R$ 7,990.00 | R$ 1,753.39 | 21.9% | 37.3% | 3.76
+Betfair            |  70 | R$ 6,153.00 | R$ -938.98 | -15.3% | 25.7% | 4.23
+Betnacional        |  70 | R$ 5,669.00 | R$ -1,662.04 | -29.3% | 20.0% | 7.49
+bet365             |  18 | R$ 5,624.00 | R$ 250.00 |  4.4% | 50.0% | 2.88
+Jogo de Ouro       |  53 | R$ 5,387.00 | R$ 903.41 | 16.8% | 39.6% | 3.41
+betpontobet        |  77 | R$ 4,304.00 | R$ -43.40 | -1.0% | 42.9% | 2.39
+Esportes da Sorte  |  51 | R$ 4,289.00 | R$ -455.19 | -10.6% | 21.6% | 6.60
+McGames            |  55 | R$ 4,100.00 | R$ 1,062.05 | 25.9% | 40.0% | 3.80
+BetMGM             |  34 | R$ 3,809.00 | R$ 195.29 |  5.1% | 38.2% | 3.32
+Betsson            |  75 | R$ 3,405.00 | R$ -373.20 | -11.0% | 24.0% | 3.58
+EstrelaBet         |  22 | R$ 3,144.00 | R$   7.52 |  0.2% | 36.4% | 3.23
+KTO                |  39 | R$ 3,060.00 | R$ -126.40 | -4.1% | 25.6% | 4.39
+Donald Bet         |  53 | R$ 2,896.00 | R$ 419.45 | 14.5% | 52.8% | 2.44
+GoldeBet           |  36 | R$ 2,729.00 | R$ 1,319.98 | 48.4% | 33.3% | 4.87
+Bateu              |  41 | R$ 2,065.00 | R$  62.00 |  3.0% | 22.0% | 4.89
+Stake              |  19 | R$ 1,821.00 | R$ 444.41 | 24.4% | 42.1% | 5.24
+
+====================================================================================================
+12. ANALISE POR ESPORTE
+====================================================================================================
+Esporte         |  Ap |    Volume |     Lucro |   ROI | TxAc |  Odd
+---------------------------------------------------------------------------
+Futebol         | 1063 | R$ 83,257.00 | R$ 4,903.73 |  5.9% | 31.5% | 4.79
+Basquete        | 296 | R$ 28,221.00 | R$ 3,653.24 | 12.9% | 34.1% | 4.09
+Tênis           |  94 | R$ 6,914.00 | R$ 1,464.40 | 21.2% | 43.6% | 3.22
+Hóquei no Gelo  |  78 | R$ 5,488.00 | R$ -1,050.51 | -19.1% | 16.7% | 4.67
+MMA             |  24 | R$ 2,021.00 | R$ 981.19 | 48.5% | 50.0% | 3.49
+Fórmula 1       |  11 | R$ 1,254.00 | R$ 1,150.90 | 91.8% | 72.7% | 2.71
+Beisebol        |  25 | R$ 1,217.00 | R$  74.59 |  6.1% | 24.0% | 4.96
+eSports         |   4 | R$ 546.00 | R$ -127.50 | -23.4% | 25.0% | 2.41
+Vôlei           |   7 | R$ 497.00 | R$ -29.43 | -5.9% | 14.3% | 3.81
+Boxe            |   1 | R$  55.00 | R$ -55.00 | -100.0% | 0.0% | 3.90
+
+====================================================================================================
+13. ANALISE POR TIPSTER
+====================================================================================================
+Tipster            |  Ap |    Volume |     Lucro |   ROI | TxAc |  Odd
+---------------------------------------------------------------------------
+paterra            | 338 | R$ 28,726.00 | R$ 4,129.39 | 14.4% | 34.9% | 4.32
+Matheus Pulga      | 232 | R$ 23,637.00 | R$ 702.19 |  3.0% | 31.0% | 4.37
+xSuarez            | 310 | R$ 19,464.00 | R$ 2,599.56 | 13.4% | 29.7% | 4.95
+Ribamar            | 176 | R$ 14,817.00 | R$ 1,549.51 | 10.5% | 28.4% | 5.56
+Carlin             | 156 | R$ 12,432.00 | R$ 854.36 |  6.9% | 39.7% | 3.88
+marcos paulo       | 116 | R$ 9,481.00 | R$ 682.07 |  7.2% | 29.3% | 4.56
+Julio Bucci        |  82 | R$ 7,286.00 | R$ 452.10 |  6.2% | 37.8% | 4.32
+Eduardo Amorim     |  81 | R$ 6,362.00 | R$ 161.94 |  2.5% | 32.1% | 3.48
+Peixe              |  57 | R$ 3,877.00 | R$ 183.03 |  4.7% | 35.1% | 3.58
+victylty           |  55 | R$ 3,388.00 | R$ -348.54 | -10.3% | 23.6% | 5.32
+
+====================================================================================================
+14. DISTRIBUICAO TEMPORAL
+====================================================================================================
+Por dia da semana:
+  Friday      : 239 apostas | R$ 17,436.00 | Lucro R$   165.43
+  Monday      : 210 apostas | R$ 17,460.00 | Lucro R$   495.50
+  Saturday    : 251 apostas | R$ 17,064.00 | Lucro R$ 1,524.39
+  Sunday      : 245 apostas | R$ 17,756.00 | Lucro R$ 1,572.29
+  Thursday    : 193 apostas | R$ 17,718.00 | Lucro R$ 2,488.81
+  Tuesday     : 253 apostas | R$ 23,902.00 | Lucro R$ 2,851.24
+  Wednesday   : 212 apostas | R$ 18,134.00 | Lucro R$ 1,867.95
+
+Por hora:
+  00h:  55 apostas | R$ 3,876.00
+  01h:  54 apostas | R$ 3,300.00
+  02h:  71 apostas | R$ 5,588.00
+  03h:  60 apostas | R$ 3,577.00
+  04h:  66 apostas | R$ 3,822.00
+  05h:  21 apostas | R$ 1,091.00
+  06h:   6 apostas | R$   247.00
+  07h:   8 apostas | R$ 1,132.00
+  08h:  31 apostas | R$ 4,322.00
+  09h: 147 apostas | R$ 9,838.00
+  10h: 114 apostas | R$ 9,492.00
+  11h:  80 apostas | R$ 7,639.00
+  12h:  88 apostas | R$ 8,522.00
+  13h:  74 apostas | R$ 7,661.00
+  14h:  78 apostas | R$ 7,340.00
+  15h:  51 apostas | R$ 3,688.00
+  16h:  58 apostas | R$ 6,721.00
+  17h:  90 apostas | R$ 6,391.00
+  18h: 134 apostas | R$ 9,724.00
+  19h:  97 apostas | R$ 7,514.00
+  20h:  78 apostas | R$ 7,071.00
+  21h:  44 apostas | R$ 3,933.00
+  22h:  58 apostas | R$ 3,606.00
+  23h:  40 apostas | R$ 3,375.00
+
+====================================================================================================
+15. ANALISE DE ODDS
+====================================================================================================
+Maior odd:    34.00
+Menor odd:    1.50
+Media:        4.53
+Mediana:      3.70
+Moda:         4.00
+Desvio:       3.61
+
+Distribuicao por faixa:
+  Odd   <1.5:    3 ( 0.19%) | TxAc: 66.67%
+  Odd  1.5-2:   96 ( 5.99%) | TxAc: 64.58%
+  Odd  2-2.5:  239 (14.91%) | TxAc: 52.30%
+  Odd  2.5-3:  224 (13.97%) | TxAc: 41.07%
+  Odd    3-4:  369 (23.02%) | TxAc: 31.44%
+  Odd    4-5:  309 (19.28%) | TxAc: 22.33%
+  Odd    5-7:  207 (12.91%) | TxAc: 16.43%
+  Odd   7-10:   82 ( 5.12%) | TxAc: 18.29%
+  Odd  10-20:   62 ( 3.87%) | TxAc:  4.84%
+  Odd    20+:   12 ( 0.75%) | TxAc:  0.00%
+
+====================================================================================================
+16. APOSTAS PENDENTES
+====================================================================================================
+Total pendentes: 3
+Volume pendente: R$ 261.00
+Odd media pend:  4.03
+
+Por esporte:
+Esporte
+Futebol    3
+Name: count, dtype: int64
+
+Por casa:
+Casa
+Novibet    2
+bet365     1
+Name: count, dtype: int64
+
+--- LISTA DE PENDENTES ---
+  2026-03-31 11:26:55 | bet365       | Futebol    | Brasil x Croácia                    | Mais de 1 Gols / 1+ Chutes ao Gol / | Odd 3.0   | R$  171.00
+  2026-03-28 07:47:55 | Novibet      | Futebol    | Senegal x Canadá & Hungria          | Todos para Ganhar / Resultado Final | Odd 5.0   | R$   45.00
+  2026-03-22 06:45:30 | Novibet      | Futebol    | Aston Villa x West Ham              | Jarrod Bowen para Marcar / Jogador  | Odd 4.1   | R$   45.00
+
+====================================================================================================
+17. SORTEIO DE 10 APOSTAS ALEATORIAS PARA VALIDACAO
+====================================================================================================
+# 1 | 2026-03-20 10:51:28 | Jogo de Ouro | Futebol    | Cagliari x Napoli         | Odd 2.95  | R$ 105.00 | Ganha   | R$   78.00
+# 2 | 2026-03-11 01:51:15 | Betfair      | Futebol    | Real Madrid x Chelsea     | Odd 15.0  | R$  25.00 | Perdida | R$  -25.00
+# 3 | 2026-03-28 01:48:40 | Blaze        | Fórmula 1  | Japanese Grand Prix Quali | Odd 2.29  | R$ 167.00 | Ganha   | R$  215.43
+# 4 | 2026-03-22 19:11:49 | Jogo de Ouro | Basquete   | Phoenix Suns x Toronto Ra | Odd 5.46  | R$  86.00 | Perdida | R$  -50.00
+# 5 | 2026-03-09 02:56:15 | Novibet      | Futebol    | West Ham x Brentford      | Odd 3.6   | R$ 122.00 | Ganha   | R$  130.00
+# 6 | 2026-03-10 14:35:42 | Esportiva    | Tênis      | Joao Fonseca x Jannik Sin | Odd 4.0   | R$  50.00 | Perdida | R$  -50.00
+# 7 | 2026-03-17 19:59:35 | Superbet     | Futebol    | Al Hilal x Vencer a parti | Odd 7.0   | R$  15.00 | Perdida | R$  -15.00
+# 8 | 2026-03-13 13:08:26 | Jogo de Ouro | Futebol    | Napoli x Lecce            | Odd 2.2   | R$ 101.00 | Perdida | R$ -100.00
+# 9 | 2026-03-21 10:00:12 | Betano       | Futebol    | Fluminense x Atlético x M | Odd 5.6   | R$  15.00 | Perdida | R$  -15.00
+#10 | 2026-03-09 16:17:18 | Betano       | Futebol    | Galatasaray x Liverpool   | Odd 2.75  | R$  31.00 | Ganha   | R$   54.25
+
+====================================================================================================
+18. VEREDICTO DA AUDITORIA
+====================================================================================================
+
+Pontos de atencao:
+  * ALTA: 39.9% calculos inconsistentes
+  * MODERADA: 38.6% odds redondas
+  * ALTA: Desvio Benford (chi2=120.9)
+
+====================================================================================================
+VEREDICTO: FORTE INDICIO DE FABRICACAO/MANIPULACAO
+A matematica nao fecha de forma organica.
+====================================================================================================

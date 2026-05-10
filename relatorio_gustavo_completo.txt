@@ -1,0 +1,203 @@
+====================================================================================================
+RELATORIO COMPLETO: GUSTAVO vs MATHEUS vs PEIXE REAL
+====================================================================================================
+
+1. RESUMO GERAL COMPARATIVO
+====================================================================================================
+Metrica                   |         Gustavo |         Matheus |      Peixe Real
+-------------------------------------------------------------------------------------
+Apostas                   |             444 |             149 |           16000
+Volume Total              | R$   23,293.90 | R$    5,968.73 |     ~581k (fut)
+Lucro Total               | R$    5,788.14 | R$      692.75 | R$ 53.339 (fut)
+ROI                       |          24.85% |          11.61% |           9.17%
+Taxa Acerto               |          34.46% |          32.21% |          34.58%
+Odd Media                 |            5.38 |            4.87 |            ~3.5
+Stake Media               | R$       52.46 | R$       40.06 | R$       52.45
+Apostas/Dia               |            34.2 |            24.8 |            30.4
+Dias de dados             |              13 |               6 |             365
+Pendentes                 |               5 |               8 |             N/A
+Vol Pendentes             | R$      326.00 | R$      368.00 |             N/A
+
+2. PEIXEESPERTO (incluindo nan) - GUSTAVO vs MATHEUS
+====================================================================================================
+
+Gustavo - PeixeEsperto:
+  Apostas: 258 (94G / 164R)
+  Volume: R$ 12,307.83
+  Lucro: R$ 4,109.64
+  ROI: 33.39%
+  Taxa Acerto: 36.43%
+  Odd Media: 4.38
+  Stake Media: R$ 47.70
+
+Matheus - PeixeEsperto:
+  Apostas: 121 (38G / 83R)
+  Volume: R$ 4,738.43
+  Lucro: R$ 354.30
+  ROI: 7.48%
+  Taxa Acerto: 31.40%
+  Odd Media: 4.87
+  Stake Media: R$ 39.16
+
+--- Comparativo PeixeEsperto ---
+Metrica              |      Gustavo |      Matheus |   Peixe Real
+-----------------------------------------------------------------
+ROI                  |       33.39% |        7.48% |        7.43%
+Taxa Acerto          |       36.43% |       31.40% |       34.70%
+Odd Media            |         4.38 |         4.87 |         3.52
+Stake Media          | R$    47.70 | R$    39.16 | R$    52.45
+Apostas              |          258 |          121 |        16000
+
+3. CASEBRE - GUSTAVO vs MATHEUS
+====================================================================================================
+
+Gustavo - Casebre:
+  Apostas: 127 (43G / 84R)
+  Volume: R$ 7,490.30
+  Lucro: R$ 1,427.20
+  ROI: 19.05%
+  Taxa Acerto: 33.86%
+  Odd Media: 4.90
+  Stake Media: R$ 58.98
+
+Matheus - Casebre:
+  Apostas: 28 (10G / 18R)
+  Volume: R$ 1,230.30
+  Lucro: R$ 338.45
+  ROI: 27.51%
+  Taxa Acerto: 35.71%
+  Odd Media: 4.89
+  Stake Media: R$ 43.94
+
+4. DESEMPENHO POR ESPORTE
+====================================================================================================
+Esporte            | G Ap |   G ROI | M Ap |   M ROI |   P ROI |   G Gap |   M Gap
+-------------------------------------------------------------------------------------
+Basquetebol        |   44 |  -15.5% |   24 |  -43.0% |   0.98 |  -16.5% |  -44.0%
+Beisebol           |    7 |   26.9% |    3 |  -12.9% |  22.04 |   +4.8% |  -34.9%
+Futebol            |  374 |   35.3% |  111 |   30.0% |   9.17 |  +26.1% |  +20.9%
+HÃ³quei no gelo    |    0 |    0.0% |    2 | -100.0% |    N/A |     N/A |     N/A
+MMA                |    0 |    0.0% |    3 |  -27.5% |  14.38 |  -14.4% |  -41.9%
+TÃ©nis             |   17 |  -41.9% |    6 |  -25.2% |    N/A |     N/A |     N/A
+eSport             |    2 | -100.0% |    0 |    0.0% |    N/A |     N/A |     N/A
+
+5. DESEMPENHO POR CASA
+====================================================================================================
+Casa                 | G Ap |   G ROI | M Ap |   M ROI |   P ROI |   G Gap |   M Gap
+-------------------------------------------------------------------------------------
+BETesporte           |   20 |  175.8% |    0 |    0.0% |    N/A |     N/A |     N/A
+Bet.Bet              |   15 |   87.8% |    0 |    0.0% |    N/A |     N/A |     N/A
+Bet365               |   23 |   40.4% |    2 |    0.0% |  22.37 |  +18.1% |  -22.4%
+BetFair              |    3 | -100.0% |    7 |    7.7% |    N/A |     N/A |     N/A
+BetMGM               |   13 |  -37.3% |    8 | -100.0% |    N/A |     N/A |     N/A
+BetPix365            |    5 |  -10.0% |    1 | -100.0% |    N/A |     N/A |     N/A
+Betano               |   41 |    8.4% |   20 |   54.6% |   9.71 |   -1.3% |  +44.8%
+Betnacional          |   26 |   42.7% |   13 |  197.3% |   8.74 |  +34.0% | +188.5%
+Betsson              |    7 |   69.4% |    2 |  121.8% |   0.59 |  +68.9% | +121.2%
+Bolsa De Aposta      |   11 |  -51.6% |    0 |    0.0% |    N/A |     N/A |     N/A
+DonaldBet            |    9 |  -26.6% |    8 |   66.1% |    N/A |     N/A |     N/A
+Esportes da Sorte    |   42 |   54.1% |    9 |  -25.2% |   0.61 |  +53.5% |  -25.9%
+Esportiva            |   62 |   20.2% |   22 |   26.8% |   8.89 |  +11.4% |  +17.9%
+EstrelaBet           |    6 | -100.0% |    2 | -100.0% |    N/A |     N/A |     N/A
+GoldeBet             |    3 |  -35.3% |    1 | -100.0% |    N/A |     N/A |     N/A
+Jogo de Ouro         |   19 |   33.9% |    0 |    0.0% |    N/A |     N/A |     N/A
+Lottu                |   18 |   -3.1% |    7 |   13.7% |    N/A |     N/A |     N/A
+MultiBet             |    4 | -100.0% |    0 |    0.0% |    N/A |     N/A |     N/A
+Novibet              |   42 |   22.5% |   12 |  -49.2% |   2.06 |  +20.4% |  -51.3%
+OleyBet              |    4 |  283.3% |    1 | -100.0% |    N/A |     N/A |     N/A
+SportingBet          |   37 |   16.5% |   18 |   48.7% |  11.65 |   +4.8% |  +37.0%
+Superbet             |    0 |    0.0% |    8 |  -63.1% |   8.88 |   -8.9% |  -72.0%
+Vaidebet             |   10 |  -16.7% |    0 |    0.0% |    N/A |     N/A |     N/A
+
+6. SEQUENCIAS E COMPORTAMENTO
+====================================================================================================
+Metrica                        |         Gustavo |         Matheus
+----------------------------------------------------------------------
+Maior sequencia Red            |              15 |              14
+Maior sequencia Green          |               6 |               8
+Media sequencia Red            |            3.20 |            3.37
+Media sequencia Green          |            1.70 |            1.66
+Runs Test Z-score              |           -2.16 |           -1.33
+Stake apos Red                 | R$       54.05 | R$       39.12
+Stake apos Green               | R$       49.42 | R$       42.59
+Stake media geral              | R$       52.46 | R$       40.06
+
+Gustavo:
+  [OK] Stake estavel apos red
+  [OK] Stake estavel apos green
+
+Matheus:
+  [OK] Stake estavel apos red
+  [OK] Stake estavel apos green
+
+7. DESEMPENHO POR HORARIO
+====================================================================================================
+Hora   | G Ap |   G ROI | M Ap |   M ROI
+---------------------------------------------
+00:00h |   20 |   49.9% |    2 |  165.6%
+01:00h |    5 |  -57.2% |    8 |  -56.6%
+02:00h |    0 |    0.0% |    6 |  -84.9%
+05:00h |    8 |  190.4% |    0 |    0.0%
+06:00h |    3 |   60.7% |    0 |    0.0%
+07:00h |    6 |   46.4% |    0 |    0.0%
+08:00h |   34 |   23.7% |    5 |   63.8%
+09:00h |   80 |   47.8% |   14 |  -14.9%
+10:00h |   65 |   68.5% |   14 |  -30.1%
+11:00h |   46 |   42.3% |   12 |  123.4%
+12:00h |   10 |   -1.4% |   10 |  -53.8%
+13:00h |   23 |   82.9% |    4 |  -22.3%
+14:00h |   20 |   -3.7% |    6 |  -31.0%
+15:00h |   25 |   30.2% |    8 |   33.4%
+16:00h |   10 |  -61.7% |    2 | -100.0%
+17:00h |   17 |  -12.1% |    6 |   27.7%
+18:00h |   30 |  -27.8% |   16 |  -37.5%
+19:00h |   13 |  -60.8% |    3 |  150.6%
+20:00h |    6 |  -63.6% |   21 |   -8.1%
+21:00h |   11 |  -64.7% |    1 | -100.0%
+22:00h |    6 |   26.1% |    1 |  120.0%
+23:00h |    5 |   31.9% |   10 |  160.9%
+
+8. DISTRIBUICAO DE STAKES E ODDS
+====================================================================================================
+Percentil    |    G Stake |    M Stake |    G Odd |    M Odd
+------------------------------------------------------------
+P10          | R$   18.00 | R$    6.52 |    2.30 |    2.37
+P25          | R$   25.00 | R$   20.00 |    2.81 |    3.00
+P50          | R$   42.00 | R$   31.00 |    3.80 |    4.00
+P75          | R$   60.00 | R$   50.00 |    5.00 |    5.30
+P90          | R$  100.00 | R$   79.00 |    9.00 |    9.00
+
+9. ANALISE DE ROI POR APOSTA INDIVIDUAL
+====================================================================================================
+Metrica                   |         Gustavo |         Matheus
+-----------------------------------------------------------------
+ROI/aposta (media)        |          51.22% |          22.46%
+ROI/aposta (mediana)      |        -100.00% |        -100.00%
+Desvio padrao             |         378.89% |         227.29%
+
+--- Modelo vs Peixe Real ---
+O Peixe real tem ROI ~7.43% em 16k apostas.
+Gustavo: 24.85% em 444 apostas
+Matheus: 11.61% em 149 apostas
+
+Gustavo EV por unidade stake: 0.854x
+  ✅ Modelo com edge positivo (similar ao Peixe)
+
+Matheus EV por unidade stake: 0.570x
+  ✅ Modelo com edge positivo (similar ao Peixe)
+
+10. INSIGHTS E RECOMENDACOES
+====================================================================================================
+
+--- Gustavo vs Matheus ---
+✅ Gustavo tem ROI 24.85% vs 11.61% de Matheus
+✅ Gustavo aposta stakes maiores (R$ 52.46 vs R$ 40.06)
+✅ Gustavo faz mais apostas/dia (34.2 vs 24.8)
+
+--- Melhores esportes ---
+Gustavo: Futebol (35.3%), Beisebol (26.9%), Basquetebol (-15.5%)
+Matheus: Futebol (30.0%), Beisebol (-12.9%), TÃ©nis (-25.2%)
+
+--- Piores esportes ---
+Gustavo: Basquetebol (-15.5%), TÃ©nis (-41.9%), eSport (-100.0%)
+Matheus: MMA (-27.5%), Basquetebol (-43.0%), HÃ³quei no gelo (-100.0%)

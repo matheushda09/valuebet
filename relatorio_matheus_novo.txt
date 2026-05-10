@@ -1,0 +1,149 @@
+====================================================================================================
+ANALISE: MATHEUS NOVO (2 DIAS DEPOIS) vs VELHO vs GUSTAVO vs PEIXE REAL
+====================================================================================================
+
+1. RESUMO GERAL - SÓ PEIXEESPERTO
+====================================================================================================
+Metrica                   |      M Velho |       M Novo |      Gustavo |        Peixe
+-------------------------------------------------------------------------------------
+Apostas                   |          121 |          145 |          258 |        16000
+Volume                    | R$ 4,738.43 | R$ 6,110.13 | R$ 12,307.83 |        ~581k
+Lucro                     | R$   354.30 | R$   707.69 | R$ 4,109.64 |         ~53k
+ROI                       |        7.48% |       11.58% |       33.39% |        7.43%
+Tx Acerto                 |       31.40% |       33.10% |       36.43% |       34.70%
+Odd Media                 |         4.87 |         4.77 |         4.38 |         ~3.5
+Stake Media               | R$    39.16 | R$    42.14 | R$    47.70 | R$    52.45
+Apostas/Dia               |         20.2 |         20.7 |         19.8 |         30.4
+Dias                      |            6 |            7 |           13 |          365
+Pendentes                 |            7 |            1 |            5 |          N/A
+Vol Pendentes             | R$   358.00 | R$    41.00 | R$   326.00 |          N/A
+
+2. EVOLUCAO DO MATHEUS (V1 vs V2 - 2 dias depois)
+====================================================================================================
+
+Diferenca em 2 dias:
+  Novas apostas: 24
+  Novo volume: R$ 1,371.70
+  Novo lucro: R$ +353.39
+  Mudanca ROI: +4.11%
+  Mudanca stake: R$ +2.98
+  Mudanca odd: -0.10
+
+  ✅ Lucro AUMENTOU em R$ 353.39
+  ✅ ROI MELHOROU de 7.48% para 11.58%
+
+3. DESEMPENHO POR DIA - MATHEUS NOVO
+====================================================================================================
+Dia          | Ap | Volume | Lucro | ROI | TxAc
+-------------------------------------------------------
+2026-04-30   |  20 | R$  155.15 | R$   81.56 |  52.6% | 35.0%
+2026-05-01   |  35 | R$ 1500.00 | R$  249.16 |  16.6% | 31.4%
+2026-05-02   |  15 | R$  644.00 | R$  501.70 |  77.9% | 53.3%
+2026-05-03   |  20 | R$  956.40 | R$ -181.76 | -19.0% | 25.0%
+2026-05-04   |  22 | R$ 1177.24 | R$ -157.24 | -13.4% | 27.3%
+2026-05-05   |  15 | R$  622.64 | R$  -65.43 | -10.5% | 26.7%
+2026-05-06   |  12 | R$  721.62 | R$   37.62 |   5.2% | 33.3%
+2026-05-07   |   6 | R$  333.08 | R$  242.08 |  72.7% | 50.0%
+
+--- Comparacao primeiro vs ultimo dia ---
+  Primeiro dia: 20 apostas, ROI 52.6%
+  Ultimo dia:   6 apostas, ROI 72.7%
+
+4. FOI SORTE OU NORMAL? (Analise estatistica)
+====================================================================================================
+
+  Novas apostas (2 dias): 24
+  Volume novo: R$ 1,371.70
+  Lucro novo: R$ +353.39
+  ROI novo: 25.76%
+  Taxa acerto novo: 41.7%
+
+  ROI amostra antiga: 7.48%
+  ROI novas apostas:  25.76%
+
+  ⚠️ As novas apostas tiveram ROI MUITO MAIOR que a media.
+     Isso sugere VARIACAO POSITIVA (sorte) nos ultimos 2 dias.
+
+5. MATHEUS NOVO vs GUSTAVO (DIRETO)
+====================================================================================================
+Metrica                   |       M Novo |      Gustavo |    Diferenca
+---------------------------------------------------------------------------
+ROI                       |       11.58% |       33.39% |      -21.81%
+Tx Acerto                 |       33.10% |       36.43% |       -3.33%
+Odd Media                 |         4.77 |         4.38 |        +0.38
+Stake Media               | R$    42.14 | R$    47.70 | R$    -5.57
+Apostas                   |          145 |          258 |         -113
+Volume                    | R$ 6,110.13 | R$ 12,307.83 | R$ -6,197.70
+Lucro                     | R$   707.69 | R$ 4,109.64 | R$ -3,401.95
+
+6. ESPORTES - MATHEUS NOVO vs GUSTAVO
+====================================================================================================
+Esporte            | MN Ap | MN ROI | MN Vol | G Ap | G ROI | G Vol | P ROI
+-----------------------------------------------------------------------------------------------
+Basquetebol        |    21 |  -34.3% | R$  860.52 |   33 |  -18.2% | R$ 2198.40 |   0.98
+Beisebol           |     3 |  -12.9% | R$  124.00 |    4 |  -20.2% | R$  141.00 |  22.04
+Futebol            |   109 |   23.4% | R$ 4597.97 |  208 |   51.4% | R$ 9344.85 |   9.17
+HÃ³quei no gelo    |     2 | -100.0% | R$   59.24 |    0 |    0.0% | R$    0.00 |    N/A
+MMA                |     3 |  -27.5% | R$  182.00 |    0 |    0.0% | R$    0.00 |  14.38
+TÃ©nis             |     7 |   18.0% | R$  286.40 |   12 |  -31.3% | R$  523.58 |    N/A
+eSport             |     0 |    0.0% | R$    0.00 |    1 | -100.0% | R$  100.00 |    N/A
+
+7. CASAS - MATHEUS NOVO vs GUSTAVO
+====================================================================================================
+Casa                 | MN Ap | MN ROI | G Ap | G ROI | P ROI
+---------------------------------------------------------------------------
+Bet.Bet              |     0 |    0.0% |   15 |   87.8% |    N/A
+Bet365               |     3 |   50.0% |    5 |   83.3% |  22.37
+BetFair              |     7 |   52.6% |    2 | -100.0% |    N/A
+BetMGM               |    11 |  -77.9% |   12 |  -28.8% |    N/A
+Betano               |    20 |   51.0% |   22 |   52.4% |   9.71
+Betnacional          |    14 |  158.6% |   23 |   58.8% |   8.74
+Betsson              |     3 |  166.9% |    7 |   69.4% |    N/A
+DonaldBet            |     8 |   66.1% |    9 |  -26.6% |    N/A
+Esportiva            |    28 |   55.5% |   50 |   40.8% |   8.89
+EstrelaBet           |     2 | -100.0% |    5 | -100.0% |    N/A
+GoldeBet             |     1 | -100.0% |    3 |  -35.3% |    N/A
+Jogo de Ouro         |     0 |    0.0% |   17 |   58.7% |    N/A
+Novibet              |    11 |   -5.9% |   36 |   24.9% |   2.06
+OleyBet              |     1 | -100.0% |    4 |  283.3% |    N/A
+SportingBet          |    18 |    7.6% |   32 |   -4.1% |  11.65
+Superbet             |    11 |  -74.9% |    0 |    0.0% |   8.88
+
+8. COMPORTAMENTO E SEQUENCIAS
+====================================================================================================
+Metrica                        | M Velho | M Novo | Gustavo
+-----------------------------------------------------------------
+Maior seq Red                  |      11 |     12 |      18
+Maior seq Green                |       7 |      8 |       4
+Runs Test Z                    |   -2.15 |  -2.49 |   -1.01
+Stake apos Red                 | R$ 39.35 | R$ 43.39 | R$ 47.40
+Stake apos Green               | R$ 39.44 | R$ 40.19 | R$ 48.31
+EV/unidade                     |   0.530 |  0.578 |   0.597
+
+9. CONCLUSAO - MATHEUS NOVO: SORTE OU NORMAL?
+====================================================================================================
+
+📊 EVOLUCAO MATHEUS:
+  Lucro: R$ 354.30 → R$ 707.69 (Δ R$ +353.39)
+  ROI: 7.48% → 11.58%
+  Apostas: 121 → 145 (+24)
+  Dias: 6 → 7
+
+📊 COMPARATIVO COM GUSTAVO:
+  Matheus ROI: 11.58% vs Gustavo 33.39%
+  Matheus Stake: R$ 42.14 vs Gustavo R$ 47.70
+  Matheus Apostas: 145 vs Gustavo 258
+
+  ⚠️ Matheus NOVO tem ROI MENOR que Gustavo.
+  ⚠️ Matheus NOVO aposta stakes MENORES que Gustavo.
+
+📊 DISTANCIA DO PEIXE REAL:
+  M Velho: gap 0.05%
+  M Novo:  gap 4.15%
+  Gustavo: gap 25.96%
+
+  ✅ Matheus NOVO esta mais proximo do Peixe que Gustavo.
+
+🎯 VEREDICTO FINAL:
+  Os ultimos 2 dias parecem ter sido SORTE (ROI 25.8% nas novas apostas).
+  Prepare-se para regressao ao normal (~7-9% ROI).
